@@ -1,0 +1,98 @@
+/* Nested menu levels for tree/folder structure */
+.menu-list,
+.submenu {
+  list-style: none;
+  margin: 0;
+  padding-left: 0;
+
+  .menu-item {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: all var(--transition-duration) var(--transition-ease);
+    position: relative;
+
+    i {
+      flex: 0 0 30px;
+      display: flex;
+      justify-content: center;
+    }
+
+    span {
+      flex: 1 1 auto;
+      transition: all var(--transition-duration) var(--transition-ease);
+    }
+
+    .collapse-arrow {
+      flex: 0 0 auto;
+      margin-left: auto;
+      transition: transform var(--transition-duration) var(--transition-ease);
+    }
+
+    &:hover {
+      background-color: var(--accent-dark);
+      color: var(--text-light);
+    }
+    &.active {
+      color: var(--accent-dark);
+
+      &:hover {
+        color: var(--text-light); 
+      }
+    }
+  }
+}
+
+/* Indentation per level to create a tree/folder structure */
+.submenu.level-0 {
+  .menu-item {
+    padding-left: 1rem; // parent
+  }
+}
+
+.submenu.level-1 {
+  background-color: #f37f3352; // Light Orange background for level 1
+  .menu-item {
+    padding-left: 2rem; // child
+  }
+}
+
+.submenu.level-2 {
+  .menu-item {
+    padding-left: 3rem; // grandchild
+  }
+}
+
+.submenu.level-3 {
+  .menu-item {
+    padding-left: 4rem; // great-grandchild
+  }
+}
+
+.submenu.level-4 {
+  .menu-item {
+    padding-left: 5rem;
+  }
+}
+
+.submenu.level-5 {
+  .menu-item {
+    padding-left: 6rem;
+  }
+}
+
+/* Arrow rotation for opened menus */
+.collapse-arrow {
+  transition: transform var(--transition-duration) var(--transition-ease);
+}
+
+.pi-chevron-down {
+  // transform: rotate(90deg);
+}
+
+
+.menu-item.disabled {
+  opacity: 0.4;
+  pointer-events: none;
+  cursor: not-allowed;
+}

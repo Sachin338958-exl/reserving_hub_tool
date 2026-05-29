@@ -1,0 +1,114 @@
+[
+  {
+    "AccidentPeriod": 2013,
+    "UltimatePremium": 49878,
+    "SelectedAprioriLossRatio": "65.0%",
+    "ManualInputLossRatio": "",
+    "LossRatioSelection": "Manual Input",
+    "UltimateLossBasedOnSelectedLossRatio": 32420.9
+  },
+  {
+    "AccidentPeriod": 2014,
+    "UltimatePremium": 84240,
+    "SelectedAprioriLossRatio": "65.0%",
+    "ManualInputLossRatio": "",
+    "LossRatioSelection": "Apriori Loss Ratio",
+    "UltimateLossBasedOnSelectedLossRatio": 54755.8
+  },
+  {
+    "AccidentPeriod": 2015,
+    "UltimatePremium": 85253,
+    "SelectedAprioriLossRatio": "65.0%",
+    "ManualInputLossRatio": "",
+    "LossRatioSelection": "Apriori Loss Ratio",
+    "UltimateLossBasedOnSelectedLossRatio": 55414.7
+  },
+  {
+    "AccidentPeriod": 2016,
+    "UltimatePremium": 82588,
+    "SelectedAprioriLossRatio": "65.0%",
+    "ManualInputLossRatio": "",
+    "LossRatioSelection": "Apriori Loss Ratio",
+    "UltimateLossBasedOnSelectedLossRatio": 53682.4
+  },
+  {
+    "AccidentPeriod": 2017,
+    "UltimatePremium": 84338,
+    "SelectedAprioriLossRatio": "67.2%",
+    "ManualInputLossRatio": "",
+    "LossRatioSelection": "Apriori Loss Ratio",
+    "UltimateLossBasedOnSelectedLossRatio": 56675.2
+  },
+  {
+    "AccidentPeriod": 2018,
+    "UltimatePremium": 85210,
+    "SelectedAprioriLossRatio": "67.2%",
+    "ManualInputLossRatio": "",
+    "LossRatioSelection": "Apriori Loss Ratio",
+    "UltimateLossBasedOnSelectedLossRatio": 57260.9
+  },
+  {
+    "AccidentPeriod": 2019,
+    "UltimatePremium": 80493,
+    "SelectedAprioriLossRatio": "67.2%",
+    "ManualInputLossRatio": "",
+    "LossRatioSelection": "Apriori Loss Ratio",
+    "UltimateLossBasedOnSelectedLossRatio": 54091.1
+  },
+  {
+    "AccidentPeriod": 2020,
+    "UltimatePremium": 83926,
+    "SelectedAprioriLossRatio": "67.6%",
+    "ManualInputLossRatio": "",
+    "LossRatioSelection": "Apriori Loss Ratio",
+    "UltimateLossBasedOnSelectedLossRatio": 56697.6
+  },
+  {
+    "AccidentPeriod": 2021,
+    "UltimatePremium": 65000,
+    "SelectedAprioriLossRatio": "67.5%",
+    "ManualInputLossRatio": "",
+    "LossRatioSelection": "Apriori Loss Ratio",
+    "UltimateLossBasedOnSelectedLossRatio": 43868.4
+  },
+  {
+    "AccidentPeriod": 2022,
+    "UltimatePremium": 81000,
+    "SelectedAprioriLossRatio": "67.4%",
+    "ManualInputLossRatio": "",
+    "LossRatioSelection": "Apriori Loss Ratio",
+    "UltimateLossBasedOnSelectedLossRatio": 54612.4
+  },
+  {
+    "AccidentPeriod": 2023,
+    "UltimatePremium": 78000,
+    "SelectedAprioriLossRatio": "67.4%",
+    "ManualInputLossRatio": "",
+    "LossRatioSelection": "Apriori Loss Ratio",
+    "UltimateLossBasedOnSelectedLossRatio": 52537.4
+  },
+  {
+    "AccidentPeriod": 2024,
+    "UltimatePremium": 84141,
+    "SelectedAprioriLossRatio": "67.3%",
+    "ManualInputLossRatio": "",
+    "LossRatioSelection": "Apriori Loss Ratio",
+    "UltimateLossBasedOnSelectedLossRatio": 56617.6
+  },
+  {
+    "AccidentPeriod": 2025,
+    "UltimatePremium": 82014,
+    "SelectedAprioriLossRatio": "67.2%",
+    "ManualInputLossRatio": "",
+    "LossRatioSelection": "Apriori Loss Ratio",
+    "UltimateLossBasedOnSelectedLossRatio": 55131.3
+  },
+  {
+    "AccidentPeriod": "Total",
+    "UltimatePremium": 1026081,
+    "SelectedAprioriLossRatio": "",
+    "ManualInputLossRatio": "",
+    "LossRatioSelection": "",
+    "UltimateLossBasedOnSelectedLossRatio": 683766
+  }
+]

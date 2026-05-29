@@ -1,0 +1,225 @@
+.login-container {
+  width: 100%;
+  height: 100%;
+  background: url("../../assets/images/Login\ page_v2.jpg") no-repeat center
+    center;
+  background-size: cover;
+  min-height: 100svh;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: clamp(1rem, 5vw, 4rem);
+  box-sizing: border-box;
+ font-family: "Lato Regular", sans-serif;
+  font-size: 10px;
+  .login-card {
+    position: relative;
+    width: 100%;
+    max-width: clamp(360px, 35vw, 520px);
+    min-width: 280px;
+    max-height: min(90vh, 640px);
+    // overflow-y: auto;
+    overflow: visible; // ✅ allow logo to escape
+
+    padding: clamp(1.5rem, 2.5vw, 3rem);
+    text-align: center;
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+
+    /* EXL logo */
+    .exl-img-container {
+      // margin-top: clamp(3rem, 8vh, 4rem);
+      display: flex;
+      justify-content: center;
+
+      .logo {
+        width: clamp(
+          60px,
+          15vw,
+          100px
+        ); // min 60px, max 100px, scales with viewport width
+        height: auto; // maintain aspect ratio
+        max-height: clamp(
+          40px,
+          10vh,
+          100px
+        ); // limit height to scale with viewport height
+        margin-bottom: 1rem;
+      }
+    }
+
+    .card-body {
+      max-height: calc(90vh - 140px); // logo + header space
+      overflow-y: hidden; // hide overflow to prevent scrollbars from logo
+      padding-top: 0.75rem;
+
+      form {
+        display: flex;
+        flex-direction: column;
+        gap: clamp(0.75rem, 1.2vh, 1.2rem);
+        width: 100%;
+
+        .p-field {
+          font-family: "Lato Regular";
+
+          .icon-input-container {
+            position: relative;
+
+            .large-input {
+              width: 100%;
+              height: clamp(2.5rem, 4vh, 2.6rem);
+              font-size: clamp(0.8rem, 1vw, 1rem);
+              font-family: "Roboto Regular" !important;
+              padding: 0 2.2rem;
+              box-sizing: border-box;
+            }
+
+            .prefix-icon,
+            .suffix-icon {
+              position: absolute;
+              top: 50%;
+              transform: translateY(-50%);
+              color: black;
+            }
+
+            .prefix-icon {
+              left: 10px;
+            }
+
+            .suffix-icon {
+              right: 10px;
+            }
+          }
+
+          .valid-email,
+          .valid-password {
+            margin-top: 0.25rem;
+            font-size: 10px;
+            color: #fb4e0b;
+            opacity: 0.8;
+            text-align: left;
+          }
+        }
+
+        /* Buttons */
+        .login-btn,
+        .sso-btn {
+          width: 100%;
+          height: clamp(44px, 6vh, 56px);
+          max-width: 100%;
+          background-color: #fb4e0b;
+          color: #fff;
+          font-size: clamp(0.9rem, 1vw, 1rem);
+          font-weight: 500;
+          border-radius: 30px;
+          border: none;
+          margin: 0.5rem auto;
+          display: block;
+        }
+
+        /* Options & links */
+        .options,
+        .divider,
+        .signup {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 0.5rem;
+          font-size: clamp(0.75rem, 1vw, 1rem);
+        }
+
+        .options {
+          justify-content: space-between;
+          font-family: "Lato Italic";
+          font-size: 10px;
+          .forgot-link {
+            color: #fb4e0b;
+            text-decoration: none;
+            font-family: "Lato Regular";
+
+            &:hover {
+              text-decoration: underline;
+            }
+          }
+        }
+
+        .divider {
+          align-items: center;
+          font-size: 10px;
+          .cust_divider {
+            flex: 1;
+            border-top: 1px solid #1a1b1f;
+            margin: 0 10px;
+          }
+        }
+
+        .signup {
+          font-family: "Lato Italic";
+          color: #1a1b1f;
+          font-size: 10px;
+          .signup-link {
+            color: #fb4e0b;
+            font-family: "Lato Regular";
+            text-decoration: none;
+
+            &:hover {
+              text-decoration: underline;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+/* Responsive tweaks for extremely small or tall screens */
+@media (max-width: 480px) {
+  .exl-img-container {
+    // margin-top: 2rem;
+    .logo {
+      width: 50px !important;
+      max-height: 50px !important;
+    }
+  }
+}
+
+@media (min-width: 1440px) {
+  .exl-img-container {
+    // margin-top: 6rem;
+    .logo {
+      width: 120px !important;
+      max-height: 100px !important;
+    }
+  }
+}
+
+/* 🔑 Height-based fix for short laptops (1152 × 648) */
+@media (max-height: 700px) {
+  .login-card {
+    max-height: 95vh !important; // allow more height for short screens
+  }
+
+  .client-logo-container {
+    width: 35% !important;
+    max-width: 125px !important;
+    transform: translate(
+      -50%,
+      -40%
+    ) !important; // move logo down for short screens
+  }
+
+  .exl-img-container {
+    // margin-top: 2.5rem !important; // reduce top margin for short screens
+    .logo {
+      width: 30% !important;
+      max-width: 90px !important;
+      margin-top: 0rem !important;
+      margin: 0rem !important;
+    }
+  }
+}

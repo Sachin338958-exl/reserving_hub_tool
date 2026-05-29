@@ -1,0 +1,113 @@
+[
+    {
+      "AccidentPeriod": 2016,
+      "IncurredLossDMUltimate": 23774,
+      "IncurredWeight": 1,
+      "PaidLossDMUltimate": 23775,
+      "PaidWeight": 1,
+      "WeightedAverageInitialExpectedUltimateLoss": 23775,
+      "ManualInputInitialExpectedUltimateLoss": null,
+      "InitialExpectedUltimateLossSelection": "Weighted Average",
+      "InitialExpectedUltimateLoss": 23775
+    },
+    {
+      "AccidentPeriod": 2017,
+      "IncurredLossDMUltimate": 25576,
+      "IncurredWeight": 1,
+      "PaidLossDMUltimate": 25526,
+      "PaidWeight": 1,
+      "WeightedAverageInitialExpectedUltimateLoss": 25551,
+      "ManualInputInitialExpectedUltimateLoss": null,
+      "InitialExpectedUltimateLossSelection": "Weighted Average",
+      "InitialExpectedUltimateLoss": 25551
+    },
+    {
+      "AccidentPeriod": 2018,
+      "IncurredLossDMUltimate": 28170,
+      "IncurredWeight": 1,
+      "PaidLossDMUltimate": 27705,
+      "PaidWeight": 1,
+      "WeightedAverageInitialExpectedUltimateLoss": 27938,
+      "ManualInputInitialExpectedUltimateLoss": null,
+      "InitialExpectedUltimateLossSelection": "Weighted Average",
+      "InitialExpectedUltimateLoss": 27938
+    },
+    {
+      "AccidentPeriod": 2019,
+      "IncurredLossDMUltimate": 33260,
+      "IncurredWeight": 1,
+      "PaidLossDMUltimate": 31731,
+      "PaidWeight": 1,
+      "WeightedAverageInitialExpectedUltimateLoss": 32495,
+      "ManualInputInitialExpectedUltimateLoss": null,
+      "InitialExpectedUltimateLossSelection": "Weighted Average",
+      "InitialExpectedUltimateLoss": 32495
+    },
+    {
+      "AccidentPeriod": 2020,
+      "IncurredLossDMUltimate": 37554,
+      "IncurredWeight": 1,
+      "PaidLossDMUltimate": 35707,
+      "PaidWeight": 1,
+      "WeightedAverageInitialExpectedUltimateLoss": 36631,
+      "ManualInputInitialExpectedUltimateLoss": null,
+      "InitialExpectedUltimateLossSelection": "Weighted Average",
+      "InitialExpectedUltimateLoss": 36631
+    },
+    {
+      "AccidentPeriod": 2021,
+      "IncurredLossDMUltimate": 34715,
+      "IncurredWeight": 1,
+      "PaidLossDMUltimate": 31812,
+      "PaidWeight": 1,
+      "WeightedAverageInitialExpectedUltimateLoss": 33263,
+      "ManualInputInitialExpectedUltimateLoss": null,
+      "InitialExpectedUltimateLossSelection": "Weighted Average",
+      "InitialExpectedUltimateLoss": 33263
+    },
+    {
+      "AccidentPeriod": 2022,
+      "IncurredLossDMUltimate": 38688,
+      "IncurredWeight": 1,
+      "PaidLossDMUltimate": 36927,
+      "PaidWeight": 1,
+      "WeightedAverageInitialExpectedUltimateLoss": 37808,
+      "ManualInputInitialExpectedUltimateLoss": null,
+      "InitialExpectedUltimateLossSelection": "Weighted Average",
+      "InitialExpectedUltimateLoss": 37808
+    },
+    {
+      "AccidentPeriod": 2023,
+      "IncurredLossDMUltimate": 43357,
+      "IncurredWeight": 1,
+      "PaidLossDMUltimate": 40254,
+      "PaidWeight": 1,
+      "WeightedAverageInitialExpectedUltimateLoss": 41805,
+      "ManualInputInitialExpectedUltimateLoss": null,
+      "InitialExpectedUltimateLossSelection": "Weighted Average",
+      "InitialExpectedUltimateLoss": 41805
+    },
+    {
+      "AccidentPeriod": 2024,
+      "IncurredLossDMUltimate": 46282,
+      "IncurredWeight": 1,
+      "PaidLossDMUltimate": 42410,
+      "PaidWeight": 1,
+      "WeightedAverageInitialExpectedUltimateLoss": 44346,
+      "ManualInputInitialExpectedUltimateLoss": null,
+      "InitialExpectedUltimateLossSelection": "Weighted Average",
+      "InitialExpectedUltimateLoss": 44346
+
+    },
+    {
+      "AccidentPeriod": 2025,
+      "IncurredLossDMUltimate": 32241,
+      "IncurredWeight": 1,
+      "PaidLossDMUltimate": 22763,
+      "PaidWeight": 1,
+      "WeightedAverageInitialExpectedUltimateLoss": 27502,
+      "ManualInputInitialExpectedUltimateLoss": 30000,
+      "InitialExpectedUltimateLossSelection": "Manual",
+      "InitialExpectedUltimateLoss": 30000
+    }
+  ]

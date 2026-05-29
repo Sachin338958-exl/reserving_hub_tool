@@ -1,0 +1,72 @@
+[
+  {
+    "ay": 2015,
+    "writtenExposure": 10000,
+    "writtenPremium": 25000,
+    "earnedExposure": 10000,
+    "earnedPremium": 25000
+  },
+  {
+    "ay": 2016,
+    "writtenExposure": 10500,
+    "writtenPremium": 26500,
+    "earnedExposure": 10500,
+    "earnedPremium": 26500
+  },
+  {
+    "ay": 2017,
+    "writtenExposure": 11000,
+    "writtenPremium": 28000,
+    "earnedExposure": 11000,
+    "earnedPremium": 28000
+  },
+  {
+    "ay": 2018,
+    "writtenExposure": 11800,
+    "writtenPremium": 31000,
+    "earnedExposure": 11800,
+    "earnedPremium": 31000
+  },
+  {
+    "ay": 2019,
+    "writtenExposure": 12500,
+    "writtenPremium": 34000,
+    "earnedExposure": 12500,
+    "earnedPremium": 34000
+  },
+  {
+    "ay": 2020,
+    "writtenExposure": 12000,
+    "writtenPremium": 33000,
+    "earnedExposure": 12000,
+    "earnedPremium": 33000
+  },
+  {
+    "ay": 2021,
+    "writtenExposure": 13000,
+    "writtenPremium": 37000,
+    "earnedExposure": 13000,
+    "earnedPremium": 37000
+  },
+  {
+    "ay": 2022,
+    "writtenExposure": 14000,
+    "writtenPremium": 42000,
+    "earnedExposure": 14000,
+    "earnedPremium": 42000
+  },
+  {
+    "ay": 2023,
+    "writtenExposure": 15500,
+    "writtenPremium": 48000,
+    "earnedExposure": 15190,
+    "earnedPremium": 47040
+  },
+  {
+    "ay": 2024,
+    "writtenExposure": 39000,
+    "writtenPremium": 52000,
+    "earnedExposure": 12000,
+    "earnedPremium": 39000
+  }
+]

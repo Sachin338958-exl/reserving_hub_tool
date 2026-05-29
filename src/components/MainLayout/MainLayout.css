@@ -1,0 +1,46 @@
+/* ========================================
+   MAIN LAYOUT
+   ======================================== */
+.main-layout {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+}
+
+.main-layout-header {
+  flex-shrink: 0;
+  border-bottom: 1px solid #d0d0d0;
+}
+
+.main-layout-sidebar {
+  flex-shrink: 0;
+  border-right: 1px solid #d0d0d0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.main-layout-content {
+  flex: 1;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+@media (max-width: 768px) {
+  .main-layout {
+    flex-direction: column;
+  }
+
+  .main-layout-sidebar {
+    max-height: 40vh;
+    border-right: none;
+    border-bottom: 1px solid #d0d0d0;
+  }
+
+  .main-layout-content {
+    flex: 1;
+  }
+}

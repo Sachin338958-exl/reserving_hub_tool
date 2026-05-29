@@ -1,0 +1,273 @@
+/* ========================================
+   SIDEBAR STYLES - RESPONSIVE NAVIGATION
+   ======================================== */
+:root {
+  --gap: 8px;
+  --sidebar-width: 220px;
+  --accent: #ff4500;
+  --accent-strong: #f8a270;
+  --text-on-accent: #fdfdfd;
+  --card-border: #d0d0d0;
+  --transition: 0.28s ease;
+}
+
+.sidebar {
+  position: fixed;
+  top: var(--gap);
+  left: var(--gap);
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  width: var(--sidebar-width);
+  height: calc(100% - calc(var(--gap) * 2));
+  gap: 6px;
+  padding: 6px;
+  background: var(--accent-strong);
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: transform var(--transition), box-shadow 0.2s ease;
+}
+
+/* ========================================
+   SIDEBAR BRAND SECTION
+   ======================================== */
+.brand .title {
+  padding: clamp(8px, 1.5vw, 12px) clamp(10px, 2vw, 16px);
+  background: var(--accent);
+  color: var(--text-on-accent);
+  border-radius: 6px;
+  font-style: italic;
+  font-size: clamp(0.8rem, 1.2vw, 1rem);
+  font-weight: 700;
+  text-align: center;
+}
+
+/* ========================================
+   SIDEBAR MENU
+   ======================================== */
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 2px;
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+.menu-item {
+  padding: 6px 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border: none;
+  border-radius: 6px;
+  color: var(--text-on-accent);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.menu-item:hover {
+  background: rgba(255, 255, 255, 0.12);
+  transform: translateX(2px);
+}
+
+.menu-item.active {
+  background: var(--accent);
+  font-weight: 700;
+}
+
+/* ========================================
+   SIDEBAR BOTTOM SECTION
+   ======================================== */
+.sidebar-bottom {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.support-btn,
+.docs-btn {
+  padding: clamp(6px, 1vw, 10px) clamp(8px, 1.5vw, 12px);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  color: var(--text-on-accent);
+  font-size: clamp(0.75rem, 0.95vw, 0.85rem);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.support-btn:hover,
+.docs-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+/* ========================================
+   SIDEBAR NOTIFICATION & BADGE
+   ======================================== */
+.notif {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-on-accent);
+  font-size: clamp(0.7rem, 0.9vw, 0.85rem);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  padding: 2px 8px;
+  background: #fff;
+  color: var(--accent);
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.7rem;
+}
+
+/* ========================================
+   USER CARD
+   ======================================== */
+.user-card {
+  margin-top: 12px;
+  padding: clamp(8px, 1.2vw, 10px);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  color: var(--text-on-accent);
+  font-size: clamp(0.75rem, 0.95vw, 0.85rem);
+}
+
+.user-card #name {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.user-card #email {
+  font-size: clamp(0.65rem, 0.85vw, 0.75rem);
+  opacity: 0.8;
+}
+
+/* ========================================
+   TOGGLE BUTTON
+   ======================================== */
+.sidebar-toggle {
+  position: fixed;
+  left: calc(var(--gap) + 8px);
+  top: calc(var(--gap) + 8px);
+  z-index: 90;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: clamp(36px, 8vw, 44px);
+  height: clamp(36px, 8vw, 44px);
+  background: var(--accent);
+  color: var(--text-on-accent);
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.sidebar-toggle:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.14);
+}
+
+.sidebar-toggle:focus {
+  outline: 2px solid rgba(255, 255, 255, 0.3);
+  outline-offset: 2px;
+}
+
+.sidebar-toggle .arrow {
+  display: inline-block;
+  width: clamp(14px, 3vw, 16px);
+  height: clamp(14px, 3vw, 16px);
+  transition: transform 0.22s ease;
+}
+
+.sidebar-toggle.is-collapsed .arrow {
+  transform: rotate(180deg);
+}
+
+/* ========================================
+   SIDEBAR COLLAPSED STATE
+   ======================================== */
+.sidebar.collapsed {
+  transform: translateX(calc(-100% - var(--gap)));
+  background: transparent;
+  box-shadow: none;
+  pointer-events: none;
+  opacity: 0.2;
+  transition: transform var(--transition), opacity var(--transition);
+}
+
+.sidebar.collapsed * {
+  visibility: hidden;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+
+/* Tablets (max-width: 1024px) */
+@media (max-width: 1024px) {
+  .sidebar {
+    width: var(--sidebar-width);
+  }
+
+  .menu-item {
+    padding: clamp(8px, 1.2vw, 10px) clamp(10px, 1.5vw, 12px);
+  }
+}
+
+/* Mobile - Small Screens (< 600px) */
+@media (max-width: 600px) {
+  :root {
+    --sidebar-width: 220px;
+    --gap: 12px;
+  }
+
+  .sidebar {
+    width: var(--sidebar-width);
+    top: calc(var(--gap) + 4px);
+    left: calc(var(--gap) + 4px);
+    height: calc(100% - calc(var(--gap) * 2 + 8px));
+  }
+
+  .brand .title {
+    font-size: 0.85rem;
+    padding: 8px 10px;
+  }
+
+  .menu {
+    gap: 6px;
+  }
+
+  .menu-item {
+    padding: 8px 10px;
+    font-size: 0.8rem;
+  }
+
+  .support-btn,
+  .docs-btn {
+    padding: 6px 10px;
+    font-size: 0.75rem;
+  }
+
+  .sidebar-toggle {
+    width: 36px;
+    height: 36px;
+  }
+}

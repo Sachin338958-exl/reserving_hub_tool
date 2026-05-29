@@ -1,0 +1,22 @@
+.Premium-component {
+    // height: calc(100% - (44px + 44px + 44px)); /* Adjust for tab header height */
+    overflow: auto;
+    padding: 0.5rem;
+   
+    /* Target the custom PrimeReact dropdown inside AG Grid */
+    .custom-aggrid-dropdown {
+      width: 100%;
+      min-width: 165px;
+      height: 28px;
+      font-size: 10px;
+      line-height: 2;
+      .p-dropdown-label {
+        padding: 0 0.5rem;
+      }
+      .p-dropdown-trigger {
+        height: 28px; // Align the trigger icon vertically
+      }
+    }
+    
+   }
+   

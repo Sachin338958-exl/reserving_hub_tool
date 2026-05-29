@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkfigma_ui_proj_frontend=globalThis.webpackChunkfigma_ui_proj_frontend||[]).push([[286],{9687(a,n,s){s.r(n),s.d(n,{default:()=>o});var e=s(6339),i=(s(5043),s(579));const o=()=>(0,i.jsx)("div",{className:"RawData-component",children:(0,i.jsx)(e.A,{})})}}]);
+//# sourceMappingURL=286.8773d58e.chunk.js.map

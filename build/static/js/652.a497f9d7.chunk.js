@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkfigma_ui_proj_frontend=globalThis.webpackChunkfigma_ui_proj_frontend||[]).push([[652],{6652(n,a,e){e.r(a),e.d(a,{default:()=>t});var o=e(579);const s=n=>(0,o.jsx)("div",{className:"Summary-component",children:"Test content"});s.defaultProps={};const t=s}}]);
+//# sourceMappingURL=652.a497f9d7.chunk.js.map

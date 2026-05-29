@@ -1,0 +1,107 @@
+/* ========================================
+   SELECTED PROFILES CONTAINER
+   ======================================== */
+.selected-container {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  width: 100%;
+  max-width: 100%;
+  gap: 0;
+  margin: 0;
+  padding: 0 0 8px 0;
+  border: none;
+  border-bottom: 1px solid var(--accent);
+  border-radius: 0;
+  background-color: var(--sidebar-bg, #f8a270);
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+/* ========================================
+   SELECTED PROFILES TITLE
+   ======================================== */
+.main-title {
+  width: 48%;
+  max-width: 180px;
+  padding: 2px 0;
+  margin: 0 auto 2px auto;
+  background-color: var(--accent);
+  color: rgb(255, 255, 255);
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* ========================================
+   PROFILES GRID
+   ======================================== */
+.profiles-grid {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  width: 100%;
+  max-width: 100%;
+  gap: 4px;
+  margin: 2px auto;
+  padding: 2px;
+  overflow-x: auto;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+
+/* Tablets (max-width: 768px) */
+@media (max-width: 768px) {
+  .selected-container {
+    flex-direction: column;
+    gap: 0;
+    max-width: 100%;
+    padding: 6px;
+    margin: 0;
+    flex-shrink: 0;
+  }
+
+  .main-title {
+    width: 100%;
+    max-width: 100%;
+    font-size: 10px;
+    margin: 0 0 6px 0;
+  }
+
+  .profiles-grid {
+    width: 100%;
+    gap: 4px;
+    flex-wrap: wrap;
+  }
+}
+
+/* Mobile (max-width: 600px) */
+@media (max-width: 600px) {
+  .selected-container {
+    flex-direction: column;
+    gap: 0;
+    max-width: 100%;
+    padding: 4px;
+    margin: 0;
+    flex-shrink: 0;
+  }
+
+  .main-title {
+    width: 100%;
+    max-width: 100%;
+    font-size: 10px;
+    margin: 0 0 4px 0;
+  }
+
+  .profiles-grid {
+    width: 100%;
+    gap: 2px;
+    flex-wrap: wrap;
+  }
+}

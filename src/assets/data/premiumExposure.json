@@ -1,0 +1,128 @@
+[
+  {
+    "accident_period": 2013,
+    "earned_premium": 20500,
+    "selected_premium_cdf": 1.0,
+    "annualized_premium": 20500,
+    "manual_input_premium": "",
+    "ultimate_premium_selection": "Annualized Premium",
+    "ultimate_premium": 20500
+  },
+  {
+    "accident_period": 2014,
+    "earned_premium": 22000,
+    "selected_premium_cdf": 1.0,
+    "annualized_premium": 22000,
+    "manual_input_premium": "",
+    "ultimate_premium_selection": "Annualized Premium",
+    "ultimate_premium": 22000
+  },
+  {
+    "accident_period": 2015,
+    "earned_premium": 23500,
+    "selected_premium_cdf": 1.0,
+    "annualized_premium": 23500,
+    "manual_input_premium": "",
+    "ultimate_premium_selection": "Annualized Premium",
+    "ultimate_premium": 23500
+  },
+  {
+    "accident_period": 2016,
+    "earned_premium": 25000,
+    "selected_premium_cdf": 1.0,
+    "annualized_premium": 25000,
+    "manual_input_premium": "",
+    "ultimate_premium_selection": "Annualized Premium",
+    "ultimate_premium": 25000
+  },
+  {
+    "accident_period": 2017,
+    "earned_premium": 26500,
+    "selected_premium_cdf": 1.0,
+    "annualized_premium": 26500,
+    "manual_input_premium": "",
+    "ultimate_premium_selection": "Annualized Premium",
+    "ultimate_premium": 26500
+  },
+  {
+    "accident_period": 2018,
+    "earned_premium": 28000,
+    "selected_premium_cdf": 1.0,
+    "annualized_premium": 28000,
+    "manual_input_premium": "",
+    "ultimate_premium_selection": "Annualized Premium",
+    "ultimate_premium": 28000
+  },
+  {
+    "accident_period": 2019,
+    "earned_premium": 31000,
+    "selected_premium_cdf": 1.0,
+    "annualized_premium": 31000,
+    "manual_input_premium": "",
+    "ultimate_premium_selection": "Annualized Premium",
+    "ultimate_premium": 31000
+  },
+  {
+    "accident_period": 2020,
+    "earned_premium": 34000,
+    "selected_premium_cdf": 1.0,
+    "annualized_premium": 34000,
+    "manual_input_premium": "",
+    "ultimate_premium_selection": "Annualized Premium",
+    "ultimate_premium": 34000
+  },
+  {
+    "accident_period": 2021,
+    "earned_premium": 33000,
+    "selected_premium_cdf": 1.0,
+    "annualized_premium": 33000,
+    "manual_input_premium": "",
+    "ultimate_premium_selection": "Annualized Premium",
+    "ultimate_premium": 33000
+  },
+  {
+    "accident_period": 2022,
+    "earned_premium": 37000,
+    "selected_premium_cdf": 1.0,
+    "annualized_premium": 37000,
+    "manual_input_premium": "",
+    "ultimate_premium_selection": "Annualized Premium",
+    "ultimate_premium": 37000
+  },
+  {
+    "accident_period": 2023,
+    "earned_premium": 42000,
+    "selected_premium_cdf": 1.0,
+    "annualized_premium": 42000,
+    "manual_input_premium": "",
+    "ultimate_premium_selection": "Annualized Premium",
+    "ultimate_premium": 42000
+  },
+  {
+    "accident_period": 2024,
+    "earned_premium": 47040,
+    "selected_premium_cdf": 1.0,
+    "annualized_premium": 47040,
+    "manual_input_premium": "",
+    "ultimate_premium_selection": "Annualized Premium",
+    "ultimate_premium": 47040
+  },
+  {
+    "accident_period": 2025,
+    "earned_premium": 39000,
+    "selected_premium_cdf": 1.0,
+    "annualized_premium": 39000,
+    "manual_input_premium": "",
+    "ultimate_premium_selection": "Annualized Premium",
+    "ultimate_premium": 39000
+  },
+  {
+    "accident_period": "Total",
+    "earned_premium": 408540,
+    "selected_premium_cdf": "",
+    "annualized_premium": 0,
+    "manual_input_premium": "",
+    "ultimate_premium_selection": "",
+    "ultimate_premium": 408540
+  }
+]

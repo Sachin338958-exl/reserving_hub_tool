@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkfigma_ui_proj_frontend=globalThis.webpackChunkfigma_ui_proj_frontend||[]).push([[815],{8408(a,s,e){e.r(s),e.d(s,{default:()=>t});var i=e(5043),n=(e(4424),e(3844),e(1977),e(4505),e(2702),e(6339),e(3240)),o=e(579);const t=()=>((0,i.useEffect)(()=>{},[]),(0,o.jsx)("div",{className:"DataDiagnostic-component",children:(0,o.jsx)(n.sv,{})}))}}]);
+//# sourceMappingURL=815.f37ca32e.chunk.js.map

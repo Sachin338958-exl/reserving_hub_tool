@@ -1,0 +1,32 @@
+// /* src/App.css */
+// .p-button {
+//   position: relative;
+//   z-index: 1000;
+// }
+
+// .p-overlaypanel {
+//   min-width: 200px;
+// }
+
+.TabsFloatingMenu-container {
+  position: relative;
+  .tabsGroup {
+    position: relative;
+  }
+  .float-button {
+    position: absolute;
+    top: 6px;
+    right: 20px;
+   background: #ff4500;
+    color: #ffffff !important;
+    border-color: transparent;
+  }
+  .toggleTableChart {
+    position: absolute;
+    top: 6px;
+    right: 60px;
+    background: #ff4500;
+    color: #ffffff !important;
+    border-color: transparent;
+  }
+}

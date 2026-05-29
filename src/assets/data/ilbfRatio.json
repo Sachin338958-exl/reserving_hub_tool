@@ -1,0 +1,132 @@
+[
+  {
+    "AccidentPeriod": 2013,
+    "UltimatePremium": 49878,
+    "SelectedAprioriLossRatio": "65%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 32421,
+    "CumulativeIncurredLoss": 52122,
+    "SelectedIncurredLossCDF": 1.0,
+    "SelectedIncurredLossPercentDeveloped": "100.00%",
+    "IncurredLossBFUltimateBasedOnLossRatio": 52122
+  },
+  {
+    "AccidentPeriod": 2014,
+    "UltimatePremium": 84240,
+    "SelectedAprioriLossRatio": "65%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 54756,
+    "CumulativeIncurredLoss": 52019,
+    "SelectedIncurredLossCDF": 1.023,
+    "SelectedIncurredLossPercentDeveloped": "97.73%",
+    "IncurredLossBFUltimateBasedOnLossRatio": 53264
+  },
+  {
+    "AccidentPeriod": 2015,
+    "UltimatePremium": 85253,
+    "SelectedAprioriLossRatio": "65%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 55415,
+    "CumulativeIncurredLoss": 54882,
+    "SelectedIncurredLossCDF": 1.126,
+    "SelectedIncurredLossPercentDeveloped": "88.84%",
+    "IncurredLossBFUltimateBasedOnLossRatio": 61065
+  },
+  {
+    "AccidentPeriod": 2016,
+    "UltimatePremium": 82588,
+    "SelectedAprioriLossRatio": "65%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 53682,
+    "CumulativeIncurredLoss": 49856,
+    "SelectedIncurredLossCDF": 1.238,
+    "SelectedIncurredLossPercentDeveloped": "80.77%",
+    "IncurredLossBFUltimateBasedOnLossRatio": 60181
+  },
+  {
+    "AccidentPeriod": 2017,
+    "UltimatePremium": 84338,
+    "SelectedAprioriLossRatio": "67%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 56675,
+    "CumulativeIncurredLoss": 46864,
+    "SelectedIncurredLossCDF": 1.362,
+    "SelectedIncurredLossPercentDeveloped": "73.42%",
+    "IncurredLossBFUltimateBasedOnLossRatio": 61926
+  },
+  {
+    "AccidentPeriod": 2018,
+    "UltimatePremium": 85210,
+    "SelectedAprioriLossRatio": "67%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 57261,
+    "CumulativeIncurredLoss": 36117,
+    "SelectedIncurredLossCDF": 1.528,
+    "SelectedIncurredLossPercentDeveloped": "65.46%",
+    "IncurredLossBFUltimateBasedOnLossRatio": 55897
+  },
+  {
+    "AccidentPeriod": 2019,
+    "UltimatePremium": 80493,
+    "SelectedAprioriLossRatio": "67%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 54091,
+    "CumulativeIncurredLoss": 26664,
+    "SelectedIncurredLossCDF": 1.864,
+    "SelectedIncurredLossPercentDeveloped": "53.63%",
+    "IncurredLossBFUltimateBasedOnLossRatio": 51744
+  },
+  {
+    "AccidentPeriod": 2020,
+    "UltimatePremium": 83926,
+    "SelectedAprioriLossRatio": "68%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 56698,
+    "CumulativeIncurredLoss": 23582,
+    "SelectedIncurredLossCDF": 2.492,
+    "SelectedIncurredLossPercentDeveloped": "40.13%",
+    "IncurredLossBFUltimateBasedOnLossRatio": 57525
+  },
+  {
+    "AccidentPeriod": 2021,
+    "UltimatePremium": 65000,
+    "SelectedAprioriLossRatio": "67%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 43868,
+    "CumulativeIncurredLoss": 15891,
+    "SelectedIncurredLossCDF": 3.854,
+    "SelectedIncurredLossPercentDeveloped": "25.95%",
+    "IncurredLossBFUltimateBasedOnLossRatio": 48378
+  },
+  {
+    "AccidentPeriod": 2022,
+    "UltimatePremium": 81000,
+    "SelectedAprioriLossRatio": "67%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 54612,
+    "CumulativeIncurredLoss": 11009,
+    "SelectedIncurredLossCDF": 7.182,
+    "SelectedIncurredLossPercentDeveloped": "13.92%",
+    "IncurredLossBFUltimateBasedOnLossRatio": 58017
+  },
+  {
+    "AccidentPeriod": 2023,
+    "UltimatePremium": 78000,
+    "SelectedAprioriLossRatio": "67%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 52537,
+    "CumulativeIncurredLoss": 1998,
+    "SelectedIncurredLossCDF": 18.136,
+    "SelectedIncurredLossPercentDeveloped": "5.51%",
+    "IncurredLossBFUltimateBasedOnLossRatio": 51638
+  },
+  {
+    "AccidentPeriod": 2024,
+    "UltimatePremium": 84141,
+    "SelectedAprioriLossRatio": "67%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 56618,
+    "CumulativeIncurredLoss": 198,
+    "SelectedIncurredLossCDF": 147.51,
+    "SelectedIncurredLossPercentDeveloped": "0.68%",
+    "IncurredLossBFUltimateBasedOnLossRatio": 56432
+  },
+  {
+    "AccidentPeriod": 2025,
+    "UltimatePremium": 82014,
+    "SelectedAprioriLossRatio": "67%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 55131,
+    "CumulativeIncurredLoss": 26,
+    "SelectedIncurredLossCDF": 500.0,
+    "SelectedIncurredLossPercentDeveloped": "0.20%",
+    "IncurredLossBFUltimateBasedOnLossRatio": 55047
+  }
+]

@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkfigma_ui_proj_frontend=globalThis.webpackChunkfigma_ui_proj_frontend||[]).push([[416],{8416(e,n,i){i.r(n),i.d(n,{default:()=>l});i(5043);var o=i(8729),r=i(579);function l(){const{user:e,logout:n}=(0,o.A)();return(0,r.jsxs)("div",{children:[(0,r.jsx)("h1",{children:"Admin Page"}),(0,r.jsxs)("p",{children:["Welcome ",e.email," (",e.role,")"]}),(0,r.jsx)("button",{onClick:n,children:"Logout"})]})}}}]);
+//# sourceMappingURL=416.aa91a5c9.chunk.js.map

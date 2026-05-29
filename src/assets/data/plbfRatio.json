@@ -1,0 +1,132 @@
+[
+  {
+    "AccidentPeriod": 2013,
+    "UltimatePremium": 49878,
+    "SelectedAprioriLossRatio": "65.00%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 32421,
+    "CumulativePaidLoss": 51575,
+    "SelectedPaidLossCDF": 1.011,
+    "SelectedPaidLossPercentDeveloped": "98.95%",
+    "PaidLossBFUltimateBasedOnLossRatio": 51915
+  },
+  {
+    "AccidentPeriod": 2014,
+    "UltimatePremium": 84240,
+    "SelectedAprioriLossRatio": "65.00%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 54756,
+    "CumulativePaidLoss": 51059,
+    "SelectedPaidLossCDF": 1.042,
+    "SelectedPaidLossPercentDeveloped": "95.92%",
+    "PaidLossBFUltimateBasedOnLossRatio": 53291
+  },
+  {
+    "AccidentPeriod": 2015,
+    "UltimatePremium": 85253,
+    "SelectedAprioriLossRatio": "65.00%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 55415,
+    "CumulativePaidLoss": 54387,
+    "SelectedPaidLossCDF": 1.136,
+    "SelectedPaidLossPercentDeveloped": "88.04%",
+    "PaidLossBFUltimateBasedOnLossRatio": 61014
+  },
+  {
+    "AccidentPeriod": 2016,
+    "UltimatePremium": 82588,
+    "SelectedAprioriLossRatio": "65.00%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 53682,
+    "CumulativePaidLoss": 48667,
+    "SelectedPaidLossCDF": 1.248,
+    "SelectedPaidLossPercentDeveloped": "80.14%",
+    "PaidLossBFUltimateBasedOnLossRatio": 59329
+  },
+  {
+    "AccidentPeriod": 2017,
+    "UltimatePremium": 84338,
+    "SelectedAprioriLossRatio": "67.20%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 56675,
+    "CumulativePaidLoss": 45951,
+    "SelectedPaidLossCDF": 1.348,
+    "SelectedPaidLossPercentDeveloped": "74.17%",
+    "PaidLossBFUltimateBasedOnLossRatio": 60590
+  },
+  {
+    "AccidentPeriod": 2018,
+    "UltimatePremium": 85210,
+    "SelectedAprioriLossRatio": "67.20%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 57261,
+    "CumulativePaidLoss": 34726,
+    "SelectedPaidLossCDF": 1.644,
+    "SelectedPaidLossPercentDeveloped": "60.81%",
+    "PaidLossBFUltimateBasedOnLossRatio": 57166
+  },
+  {
+    "AccidentPeriod": 2019,
+    "UltimatePremium": 80493,
+    "SelectedAprioriLossRatio": "67.20%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 54091,
+    "CumulativePaidLoss": 25485,
+    "SelectedPaidLossCDF": 2.026,
+    "SelectedPaidLossPercentDeveloped": "49.35%",
+    "PaidLossBFUltimateBasedOnLossRatio": 52883
+  },
+  {
+    "AccidentPeriod": 2020,
+    "UltimatePremium": 83926,
+    "SelectedAprioriLossRatio": "67.56%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 56698,
+    "CumulativePaidLoss": 22502,
+    "SelectedPaidLossCDF": 2.696,
+    "SelectedPaidLossPercentDeveloped": "37.09%",
+    "PaidLossBFUltimateBasedOnLossRatio": 58168
+  },
+  {
+    "AccidentPeriod": 2021,
+    "UltimatePremium": 65000,
+    "SelectedAprioriLossRatio": "67.49%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 43868,
+    "CumulativePaidLoss": 14684,
+    "SelectedPaidLossCDF": 4.302,
+    "SelectedPaidLossPercentDeveloped": "23.24%",
+    "PaidLossBFUltimateBasedOnLossRatio": 48356
+  },
+  {
+    "AccidentPeriod": 2022,
+    "UltimatePremium": 81000,
+    "SelectedAprioriLossRatio": "67.42%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 54612,
+    "CumulativePaidLoss": 10315,
+    "SelectedPaidLossCDF": 10.619,
+    "SelectedPaidLossPercentDeveloped": "9.42%",
+    "PaidLossBFUltimateBasedOnLossRatio": 59785
+  },
+  {
+    "AccidentPeriod": 2023,
+    "UltimatePremium": 78000,
+    "SelectedAprioriLossRatio": "67.36%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 52537,
+    "CumulativePaidLoss": 1627,
+    "SelectedPaidLossCDF": 16.625,
+    "SelectedPaidLossPercentDeveloped": "6.02%",
+    "PaidLossBFUltimateBasedOnLossRatio": 51004
+  },
+  {
+    "AccidentPeriod": 2024,
+    "UltimatePremium": 84141,
+    "SelectedAprioriLossRatio": "67.29%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 56618,
+    "CumulativePaidLoss": 149,
+    "SelectedPaidLossCDF": 176.825,
+    "SelectedPaidLossPercentDeveloped": "0.57%",
+    "PaidLossBFUltimateBasedOnLossRatio": 56446
+  },
+  {
+    "AccidentPeriod": 2025,
+    "UltimatePremium": 82014,
+    "SelectedAprioriLossRatio": "67.22%",
+    "ExpectedUltimateLossBasedInAprioriLossRatio": 55131,
+    "CumulativePaidLoss": 19,
+    "SelectedPaidLossCDF": 1374.122,
+    "SelectedPaidLossPercentDeveloped": "0.07%",
+    "PaidLossBFUltimateBasedOnLossRatio": 55110
+  }
+]

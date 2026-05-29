@@ -1,0 +1,93 @@
+[
+  {
+    "AccidentPeriod": 2013,
+    "CumulativeReportedCounts": 804,
+    "SelectedReportedCountsCDF": 1.000,
+    "SelectedReportedCountsDeveloped": "100.0%",
+    "ReportedCountsDMUltimate": 804
+  },
+  {
+    "AccidentPeriod": 2014,
+    "CumulativeReportedCounts": 165,
+    "SelectedReportedCountsCDF": 1.000,
+    "SelectedReportedCountsDeveloped": "100.0%",
+    "ReportedCountsDMUltimate": 165
+  },
+  {
+    "AccidentPeriod": 2015,
+    "CumulativeReportedCounts": 268,
+    "SelectedReportedCountsCDF": 1.000,
+    "SelectedReportedCountsDeveloped": "100.0%",
+    "ReportedCountsDMUltimate": 268
+  },
+  {
+    "AccidentPeriod": 2016,
+    "CumulativeReportedCounts": 490,
+    "SelectedReportedCountsCDF": 1.000,
+    "SelectedReportedCountsDeveloped": "100.0%",
+    "ReportedCountsDMUltimate": 490
+  },
+  {
+    "AccidentPeriod": 2017,
+    "CumulativeReportedCounts": 899,
+    "SelectedReportedCountsCDF": 1.000,
+    "SelectedReportedCountsDeveloped": "100.0%",
+    "ReportedCountsDMUltimate": 899
+  },
+  {
+    "AccidentPeriod": 2018,
+    "CumulativeReportedCounts": 432,
+    "SelectedReportedCountsCDF": 1.000,
+    "SelectedReportedCountsDeveloped": "100.0%",
+    "ReportedCountsDMUltimate": 432
+  },
+  {
+    "AccidentPeriod": 2019,
+    "CumulativeReportedCounts": 280,
+    "SelectedReportedCountsCDF": 1.000,
+    "SelectedReportedCountsDeveloped": "100.0%",
+    "ReportedCountsDMUltimate": 280
+  },
+  {
+    "AccidentPeriod": 2020,
+    "CumulativeReportedCounts": 175,
+    "SelectedReportedCountsCDF": 1.000,
+    "SelectedReportedCountsDeveloped": "100.0%",
+    "ReportedCountsDMUltimate": 175
+  },
+  {
+    "AccidentPeriod": 2021,
+    "CumulativeReportedCounts": 187,
+    "SelectedReportedCountsCDF": 1.000,
+    "SelectedReportedCountsDeveloped": "100.0%",
+    "ReportedCountsDMUltimate": 187
+  },
+  {
+    "AccidentPeriod": 2022,
+    "CumulativeReportedCounts": 145,
+    "SelectedReportedCountsCDF": 1.000,
+    "SelectedReportedCountsDeveloped": "100.0%",
+    "ReportedCountsDMUltimate": 145
+  },
+  {
+    "AccidentPeriod": 2023,
+    "CumulativeReportedCounts": 227,
+    "SelectedReportedCountsCDF": 1.002,
+    "SelectedReportedCountsDeveloped": "99.8%",
+    "ReportedCountsDMUltimate": 227
+  },
+  {
+    "AccidentPeriod": 2024,
+    "CumulativeReportedCounts": 830,
+    "SelectedReportedCountsCDF": 1.153,
+    "SelectedReportedCountsDeveloped": "86.7%",
+    "ReportedCountsDMUltimate": 957
+  },
+  {
+    "AccidentPeriod": 2025,
+    "CumulativeReportedCounts": 369,
+    "SelectedReportedCountsCDF": 1.650,
+    "SelectedReportedCountsDeveloped": "60.6%",
+    "ReportedCountsDMUltimate": 609
+  }
+]

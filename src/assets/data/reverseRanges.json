@@ -1,0 +1,12 @@
+[
+    {
+      "AccidentPeriod": 2016,
+      "StandardDeviationOfUltimateLosses":" ",
+      "LowUltimateLossAndALAE": " ",
+      "SelectedUltimateLossAndALAE": " ",
+      "HighUltimateLossAndALAE": " ",
+      "LowUnpaidLossAndALAE": 500,
+      "SelectedUnpaidLossAndALAE": 1000,
+      "HighUnpaidLossAndALAE": 1500
+    }
+]

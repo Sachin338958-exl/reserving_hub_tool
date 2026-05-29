@@ -1,0 +1,69 @@
+.GenericTabs-component {
+  // display: flex;
+  // flex-direction: column;
+  height: 100%;
+  .dropdown-wrapper {
+    position: absolute;
+    z-index: 9;
+    right: 20px;
+    margin-top: -30px;
+  }
+  .toggle-button-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    padding: 0.5rem;
+    .toggle-button {
+      margin-left: 0.5rem;
+    }
+    .level-0 {
+      position: relative;
+      right: auto;
+      margin: 0;
+      width: 35px;
+      height: 35px;
+      border-radius: 30px;
+      background: #ff4500;
+      color: #ffffff !important;
+      border-color: transparent;
+      z-index: 9;
+    }
+    .level-1 {
+      position: relative;
+      right: auto;
+      margin: 0;
+      width: 40px;
+      height: 40px;
+      border-radius: 30px;
+      background: #ff4500;
+      color: #ffffff !important;
+      border-color: transparent;
+      z-index: 9;
+    }
+    .level-2 {
+      position: relative;
+      right: auto;
+      margin: 0;
+      width: 40px;
+      height: 40px;
+      border-radius: 30px;
+      background: #ff4500;
+      color: #ffffff !important;
+      border-color: transparent;
+      z-index: 9;
+    }
+  }
+
+  .p-tabview-panels {
+    margin: 1.5px 0px 0px 0px;
+    height: 100%;
+    padding: 0px;
+    .p-tabview-panel {
+      height: 100%;
+      padding: 0px;
+      .content {
+        height: 100%;
+        padding: 0px;
+      }
+    }
+  }
+}

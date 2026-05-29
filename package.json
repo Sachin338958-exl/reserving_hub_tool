@@ -1,0 +1,43 @@
+{
+  "name": "figma-ui-proj-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test --env=jsdom",
+    "eject": "react-scripts eject"
+  },
+  "dependencies": {
+    "@craco/craco": "^7.1.0",
+    "ag-grid-community": "^35.2.0",
+    "ag-grid-react": "^35.2.0",
+    "chart.js": "^4.5.1",
+    "echarts": "^6.0.0",
+    "echarts-for-react": "^3.0.6",
+    "primeflex": "^4.0.0",
+    "primeicons": "^7.0.0",
+    "primereact": "^10.9.7",
+    "react": "^18.2.0",
+    "react-chartjs-2": "^5.3.1",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^7.13.1",
+    "react-scripts": "5.0.1"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "sass": "^1.99.0",
+    "sass-loader": "^16.0.7"
+  }
+}

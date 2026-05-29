@@ -1,0 +1,132 @@
+[
+  {
+    "accidentPeriod": "2013",
+    "ultimateLossMovement": 258,
+    "experience": 416,
+    "assumptions": -158,
+    "methodChange": null,
+    "claimSpecific": null,
+    "largeLoss": null,
+    "latency": null
+  },
+  {
+    "accidentPeriod": "2014",
+    "ultimateLossMovement": 1847,
+    "experience": 1002,
+    "assumptions": 845,
+    "methodChange": null,
+    "claimSpecific": null,
+    "largeLoss": null,
+    "latency": null
+  },
+  {
+    "accidentPeriod": "2015",
+    "ultimateLossMovement": 7362,
+    "experience": 1735,
+    "assumptions": 5627,
+    "methodChange": null,
+    "claimSpecific": null,
+    "largeLoss": null,
+    "latency": null
+  },
+  {
+    "accidentPeriod": "2016",
+    "ultimateLossMovement": 12927,
+    "experience": 2440,
+    "assumptions": 10486,
+    "methodChange": null,
+    "claimSpecific": null,
+    "largeLoss": null,
+    "latency": null
+  },
+  {
+    "accidentPeriod": "2017",
+    "ultimateLossMovement": 12882,
+    "experience": 1444,
+    "assumptions": 13783,
+    "methodChange": -2345,
+    "claimSpecific": null,
+    "largeLoss": null,
+    "latency": null
+  },
+  {
+    "accidentPeriod": "2018",
+    "ultimateLossMovement": 19316,
+    "experience": 4743,
+    "assumptions": 13456,
+    "methodChange": 1117,
+    "claimSpecific": null,
+    "largeLoss": null,
+    "latency": null
+  },
+  {
+    "accidentPeriod": "2019",
+    "ultimateLossMovement": 19328,
+    "experience": 6078,
+    "assumptions": 10709,
+    "methodChange": 2541,
+    "claimSpecific": null,
+    "largeLoss": null,
+    "latency": null
+  },
+  {
+    "accidentPeriod": "2020",
+    "ultimateLossMovement": 618,
+    "experience": -334,
+    "assumptions": 951,
+    "methodChange": null,
+    "claimSpecific": null,
+    "largeLoss": null,
+    "latency": null
+  },
+  {
+    "accidentPeriod": "2021",
+    "ultimateLossMovement": -8976,
+    "experience": -10588,
+    "assumptions": 1611,
+    "methodChange": null,
+    "claimSpecific": null,
+    "largeLoss": null,
+    "latency": null
+  },
+  {
+    "accidentPeriod": "2022",
+    "ultimateLossMovement": 1830,
+    "experience": 2086,
+    "assumptions": -256,
+    "methodChange": null,
+    "claimSpecific": null,
+    "largeLoss": null,
+    "latency": null
+  },
+  {
+    "accidentPeriod": "2023",
+    "ultimateLossMovement": -241,
+    "experience": -1255,
+    "assumptions": 1015,
+    "methodChange": null,
+    "claimSpecific": null,
+    "largeLoss": null,
+    "latency": null
+  },
+  {
+    "accidentPeriod": "2024",
+    "ultimateLossMovement": -3448,
+    "experience": -5131,
+    "assumptions": 1683,
+    "methodChange": null,
+    "claimSpecific": null,
+    "largeLoss": null,
+    "latency": null
+  },
+  {
+    "accidentPeriod": "2025",
+    "ultimateLossMovement": 0,
+    "experience": 0,
+    "assumptions": 0,
+    "methodChange": 0,
+    "claimSpecific": 0,
+    "largeLoss": 0,
+    "latency": 0
+  }
+]

@@ -1,0 +1,78 @@
+.IncurredDm-component {
+  // height: calc(100% - (44px + 44px + 44px)); /* Adjust for tab header height */
+  overflow: auto;
+  padding: 0.5rem;
+  /* AG Grid overrides scoped inside this container only */
+  // .ag-theme-alpine {
+  //   display: flex;
+  //   flex-direction: column;
+  //   height: 100%; /* take full height of parent tab panel */
+  //   width: 100%;
+  //   box-sizing: border-box;
+
+  //   .ag-header {
+  //     flex: 0 0 auto; /* fixed header */
+  //   }
+
+  //   .ag-body-viewport {
+  //     flex: 1 1 auto; /* take remaining space */
+  //     overflow-y: auto;
+  //     overflow-x: auto;
+  //   }
+
+  //   .ag-paging-panel {
+  //     flex: 0 0 auto; /* fixed pagination */
+  //   }
+
+  //   .ag-root-wrapper {
+  //     display: flex;
+  //     flex-direction: column;
+  //     height: 100%;
+  //     width: 100%;
+  //     .ag-root-wrapper-body {
+  //       flex: 1 1 auto;
+  //       display: flex;
+  //       flex-direction: row;
+  //       height: 100%;
+  //     }
+  //   }
+  // }
+
+  .incurred-dm-inline-cell {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    width: 100%;
+    padding: 8px 0;
+  }
+
+  .incurred-dm-inline-input {
+    width: 100%;
+    min-width: 90px;
+  }
+
+  .incurred-dm-inline-comment-btn {
+    width: 22px;
+    height: 22px;
+    flex: 0 0 auto;
+  }
+
+  .incurred-dm-inline-comment-textarea {
+    width: 100%;
+    min-height: 90px;
+    resize: vertical;
+  }
+}
+
+.incurred-dm-inline-comment-popover {
+  &.p-overlaypanel {
+    width: 150px;
+    z-index: 1300;
+    transform: translateY(calc(-100% - 0.75rem));
+
+    &:before,
+    &:after {
+      display: none;
+    }
+  }
+}

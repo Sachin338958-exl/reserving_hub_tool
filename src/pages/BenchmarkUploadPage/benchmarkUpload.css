@@ -1,0 +1,370 @@
+/* ========================================
+   BENCHMARK UPLOAD PAGE
+   ======================================== */\n.benchmark-upload-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+
+.benchmark-upload-title {
+  font-size: 10px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.benchmark-upload-content {
+  padding: 32px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* ========================================
+   DRAG & DROP AREA
+   ======================================== */\n.drag-drop-area {
+  padding: 48px 32px;
+  margin-bottom: 32px;
+  background-color: #fafafa;
+  border: 2px dashed #d0d0d0;
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.drag-drop-area:hover {
+  background-color: #f0f7ff;
+  border-color: #2563eb;
+}
+
+.drag-drop-area.dragging {
+  background-color: #eff6ff;
+  border-color: #2563eb;
+  box-shadow: 0 0 12px rgba(37, 99, 235, 0.15);
+}
+
+.drag-drop-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.drag-drop-icon {
+  width: 48px;
+  height: 48px;
+  opacity: 0.7;
+  color: #2563eb;
+}
+
+.drag-drop-text {
+  margin: 0;
+  font-size: 10px;
+  font-weight: 500;
+  color: #333;
+}
+
+.drag-drop-subtext {
+  margin: 0;
+  font-size: 10px;
+  color: #666;
+}
+
+.file-input-hidden {
+  display: none;
+}
+
+.file-input-label {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 10px 24px;
+  background-color: #2563eb;
+  color: white;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.file-input-label:hover {
+  background-color: #1d4ed8;
+}
+
+/* Uploaded Files Section */
+.uploaded-files-section {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid #e5e5e5;
+}
+
+.uploaded-files-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.uploaded-files-header h2 {
+  margin: 0;
+  font-size: 10px;
+  font-weight: 600;
+  color: #333;
+}
+
+.clear-all-btn {
+  padding: 8px 16px;
+  background-color: #f3f4f6;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  color: #6b7280;
+  font-size: 10px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.clear-all-btn:hover {
+  background-color: #e5e7eb;
+  border-color: #9ca3af;
+  color: #4b5563;
+}
+
+.uploaded-files-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.file-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.file-item:hover {
+  background-color: #f3f4f6;
+  border-color: #d1d5db;
+}
+
+.file-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.file-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.file-name {
+  margin: 0;
+  font-size: 10px;
+  font-weight: 500;
+  color: #1f2937;
+  word-break: break-word;
+}
+
+.file-size {
+  margin: 0;
+  font-size: 10px;
+  color: #9ca3af;
+}
+
+.file-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+}
+
+/* ========================================
+   STATUS BADGE & PROGRESS
+   ======================================== */
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.status-badge.pending {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+/* Progress Circle */
+.status-progress {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+}
+
+.progress-circle {
+  width: 60px;
+  height: 60px;
+}
+
+.progress-circle-bg {
+  fill: none;
+  stroke: #e5e7eb;
+  stroke-width: 3;
+}
+
+.progress-circle-fill {
+  fill: none;
+  stroke: #2563eb;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 282.7;
+  stroke-dashoffset: 282.7;
+  transform: rotate(-90deg);
+  transform-origin: 50px 50px;
+  transition: stroke-dashoffset 0.3s ease;
+}
+
+.progress-text {
+  position: absolute;
+  font-size: 10px;
+  font-weight: 600;
+  color: #2563eb;
+}
+
+/* Success Status */
+.status-success {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #d1fae5;
+  border-radius: 50%;
+}
+
+.success-icon {
+  width: 24px;
+  height: 24px;
+  color: #059669;
+  fill: currentColor;
+}
+
+/* Error Status */
+.status-error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #fee2e2;
+  border-radius: 50%;
+}
+
+.error-icon {
+  width: 24px;
+  height: 24px;
+  color: #dc2626;
+  fill: currentColor;
+}
+
+/* Remove File Button */
+.remove-file-btn {
+  padding: 6px 12px;
+  background-color: transparent;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  color: #6b7280;
+  cursor: pointer;
+  font-size: 10px;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+}
+
+.remove-file-btn:hover {
+  background-color: #fee2e2;
+  border-color: #fca5a5;
+  color: #dc2626;
+}
+
+/* ========================================
+   UPLOAD BUTTON CONTAINER
+   ======================================== */
+.upload-button-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+.submit-button.upload-btn {
+  min-width: 200px;
+  padding: 12px 48px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.submit-button.upload-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.submit-button.upload-btn.uploading {
+  pointer-events: none;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+@media (max-width: 768px) {
+  .benchmark-upload-container {
+    padding: 16px;
+  }
+
+  .benchmark-upload-content {
+    padding: 20px;
+  }
+
+  .drag-drop-area {
+    padding: 32px 16px;
+  }
+
+  .uploaded-files-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .file-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .file-status {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .remove-file-btn {
+    margin-left: auto;
+  }
+}

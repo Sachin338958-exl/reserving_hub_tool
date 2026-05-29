@@ -1,0 +1,132 @@
+[
+    {
+      "AccidentPeriod": 2013,
+      "CumulativePaidLoss": 18900,
+      "LargeLossesPaid": 0,
+      "LargeLossesIncurred": 0,
+      "CumulativePaidLossXLargeLossesPaid": 15900,
+      "SelectedPaidLossCDF": 1.001,
+      "SelectedPaidLossPercentDeveloped": "99.9%",
+      "PaidLossDMUltimate": 19220
+    },
+    {
+      "AccidentPeriod": 2014,
+      "CumulativePaidLoss": 20650,
+      "LargeLossesPaid": 0,
+      "LargeLossesIncurred": 0,
+      "CumulativePaidLossXLargeLossesPaid": 17250,
+      "SelectedPaidLossCDF": 1.001,
+      "SelectedPaidLossPercentDeveloped": "99.9%",
+      "PaidLossDMUltimate": 20975
+    },
+    {
+      "AccidentPeriod": 2015,
+      "CumulativePaidLoss": 22300,
+      "LargeLossesPaid": 0,
+      "LargeLossesIncurred": 0,
+      "CumulativePaidLossXLargeLossesPaid": 18500,
+      "SelectedPaidLossCDF": 1.001,
+      "SelectedPaidLossPercentDeveloped": "99.9%",
+      "PaidLossDMUltimate": 22630
+    },
+    {
+      "AccidentPeriod": 2016,
+      "CumulativePaidLoss": 23450,
+      "LargeLossesPaid": 0,
+      "LargeLossesIncurred": 0,
+      "CumulativePaidLossXLargeLossesPaid": 19250,
+      "SelectedPaidLossCDF": 1.001,
+      "SelectedPaidLossPercentDeveloped": "99.9%",
+      "PaidLossDMUltimate": 23775
+    },
+    {
+      "AccidentPeriod": 2017,
+      "CumulativePaidLoss": 25200,
+      "LargeLossesPaid": 0,
+      "LargeLossesIncurred": 0,
+      "CumulativePaidLossXLargeLossesPaid": 20400,
+      "SelectedPaidLossCDF": 1.001,
+      "SelectedPaidLossPercentDeveloped": "99.9%",
+      "PaidLossDMUltimate": 25526
+    },
+    {
+      "AccidentPeriod": 2018,
+      "CumulativePaidLoss": 27200,
+      "LargeLossesPaid": 0,
+      "LargeLossesIncurred": 0,
+      "CumulativePaidLossXLargeLossesPaid": 22000,
+      "SelectedPaidLossCDF": 1.005,
+      "SelectedPaidLossPercentDeveloped": "99.5%",
+      "PaidLossDMUltimate": 27705
+    },
+    {
+      "AccidentPeriod": 2019,
+      "CumulativePaidLoss": 30900,
+      "LargeLossesPaid": 0,
+      "LargeLossesIncurred": 0,
+      "CumulativePaidLossXLargeLossesPaid": 24500,
+      "SelectedPaidLossCDF": 1.014,
+      "SelectedPaidLossPercentDeveloped": "98.7%",
+      "PaidLossDMUltimate": 31731
+    },
+    {
+      "AccidentPeriod": 2020,
+      "CumulativePaidLoss": 34200,
+      "LargeLossesPaid": 0,
+      "LargeLossesIncurred": 0,
+      "CumulativePaidLossXLargeLossesPaid": 26000,
+      "SelectedPaidLossCDF": 1.031,
+      "SelectedPaidLossPercentDeveloped": "97.0%",
+      "PaidLossDMUltimate": 35707
+    },
+    {
+      "AccidentPeriod": 2021,
+      "CumulativePaidLoss": 29800,
+      "LargeLossesPaid": 0,
+      "LargeLossesIncurred": 0,
+      "CumulativePaidLossXLargeLossesPaid": 22300,
+      "SelectedPaidLossCDF": 1.063,
+      "SelectedPaidLossPercentDeveloped": "94.0%",
+      "PaidLossDMUltimate": 31812
+    },
+    {
+      "AccidentPeriod": 2022,
+      "CumulativePaidLoss": 33200,
+      "LargeLossesPaid": 0,
+      "LargeLossesIncurred": 0,
+      "CumulativePaidLossXLargeLossesPaid": 23400,
+      "SelectedPaidLossCDF": 1.125,
+      "SelectedPaidLossPercentDeveloped": "88.9%",
+      "PaidLossDMUltimate": 36927
+    },
+    {
+      "AccidentPeriod": 2023,
+      "CumulativePaidLoss": 33400,
+      "LargeLossesPaid": 0,
+      "LargeLossesIncurred": 0,
+      "CumulativePaidLossXLargeLossesPaid": 21400,
+      "SelectedPaidLossCDF": 1.264,
+      "SelectedPaidLossPercentDeveloped": "79.1%",
+      "PaidLossDMUltimate": 40254
+    },
+    {
+      "AccidentPeriod": 2024,
+      "CumulativePaidLoss": 31500,
+      "LargeLossesPaid": 0,
+      "LargeLossesIncurred": 0,
+      "CumulativePaidLossXLargeLossesPaid": 15700,
+      "SelectedPaidLossCDF": 1.587,
+      "SelectedPaidLossPercentDeveloped": "63.0%",
+      "PaidLossDMUltimate": 42410
+    },
+    {
+      "AccidentPeriod": 2025,
+      "CumulativePaidLoss": 19000,
+      "LargeLossesPaid": 0,
+      "LargeLossesIncurred": 0,
+      "CumulativePaidLossXLargeLossesPaid": 800,
+      "SelectedPaidLossCDF": 2.829,
+      "SelectedPaidLossPercentDeveloped": "35.3%",
+      "PaidLossDMUltimate": 22763
+    }
+  ]

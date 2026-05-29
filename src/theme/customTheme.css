@@ -1,0 +1,281 @@
+/* ========================================
+   CUSTOM PRIMEREACT THEME
+   Matches existing color scheme
+   ======================================== */
+
+:root {
+  /* Primary Colors (Orange Theme) */
+  --primary-color: #ff4500;
+  --primary-light: #f8a270;
+  --primary-dark: #e63f00;
+  
+  /* Background & Surface Colors */
+  --surface-ground: #f4f4f4;
+  --surface-section: #ffffff;
+  --surface-border: #d0d0d0;
+  
+  /* Text Colors */
+  --text-color: #111;
+  --text-color-secondary: #555;
+  --text-on-accent: #fdfdfd;
+  
+  /* Semantic Colors */
+  --green-500: #22c55e;
+  --red-500: #ef4444;
+  --yellow-500: #f59e0b;
+  --blue-500: #3b82f6;
+  
+  /* Spacing & Radius */
+  --border-radius: 6px;
+  --spacing-unit: 8px;
+}
+
+/* Override PrimeReact Button */
+.p-button {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+  color: var(--text-on-accent) !important;
+  border-radius: var(--border-radius) !important;
+  font-weight: 500;
+  transition: all 0.22s ease;
+}
+
+.p-button:hover {
+  background-color: var(--primary-dark) !important;
+  border-color: var(--primary-dark) !important;
+}
+
+.p-button:focus {
+  box-shadow: 0 0 0 0.2rem rgba(255, 69, 0, 0.25) !important;
+}
+
+.p-button.p-button-secondary {
+  background-color: var(--surface-section) !important;
+  border-color: var(--surface-border) !important;
+  color: var(--text-color) !important;
+}
+
+.p-button.p-button-secondary:hover {
+  background-color: var(--surface-ground) !important;
+}
+
+.p-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Override PrimeReact Dropdown */
+.p-dropdown {
+  background-color: var(--surface-section) !important;
+  border-color: var(--surface-border) !important;
+  color: var(--text-color) !important;
+  border-radius: var(--border-radius) !important;
+}
+
+.p-dropdown:hover {
+  border-color: var(--primary-light) !important;
+}
+
+.p-dropdown-trigger {
+  color: var(--text-color) !important;
+}
+
+.p-dropdown-panel {
+  background-color: var(--surface-section) !important;
+  border-color: var(--surface-border) !important;
+  border-radius: var(--border-radius) !important;
+}
+
+.p-dropdown-item:hover {
+  background-color: #ffeee6 !important;
+  color: var(--text-color) !important;
+}
+
+.p-dropdown-item.p-highlight {
+  background-color: var(--primary-light) !important;
+  color: var(--text-color) !important;
+}
+
+/* Override PrimeReact Input */
+.p-inputtext {
+  background-color: var(--surface-section) !important;
+  border-color: var(--surface-border) !important;
+  color: var(--text-color) !important;
+  border-radius: var(--border-radius) !important;
+}
+
+.p-inputtext:focus {
+  border-color: var(--primary-color) !important;
+  box-shadow: 0 0 0 0.2rem rgba(255, 69, 0, 0.25) !important;
+}
+
+/* Override PrimeReact Card */
+.p-card {
+  background-color: var(--surface-section) !important;
+  border-color: var(--surface-border) !important;
+  border-radius: var(--border-radius) !important;
+}
+
+.p-card-header {
+  background-color: var(--surface-ground) !important;
+  border-color: var(--surface-border) !important;
+}
+
+.p-card-title {
+  color: var(--text-color) !important;
+  font-weight: 600;
+}
+
+/* Override PrimeReact Panel */
+.p-panel {
+  background-color: var(--surface-section) !important;
+  border-color: var(--surface-border) !important;
+  border-radius: var(--border-radius) !important;
+}
+
+.p-panel-header {
+  background-color: var(--surface-ground) !important;
+  border-color: var(--surface-border) !important;
+}
+
+.p-panel-title {
+  color: var(--text-color) !important;
+  font-weight: 600;
+}
+
+.p-panel-header .p-panel-header-icon {
+  color: var(--text-color) !important;
+}
+
+.p-panel-header .p-panel-header-icon:hover {
+  color: var(--primary-color) !important;
+}
+
+/* Override PrimeReact Table */
+.p-datatable {
+  background-color: var(--surface-section) !important;
+  color: var(--text-color) !important;
+}
+
+.p-datatable .p-datatable-header {
+  background-color: var(--surface-ground) !important;
+  border-color: var(--surface-border) !important;
+}
+
+.p-datatable .p-datatable-thead > tr > th {
+  background-color: #2c3e50;
+  color: var(--text-on-accent) !important;
+  border-color: var(--surface-border) !important;
+  font-weight: 700;
+}
+
+.p-datatable .p-datatable-tbody > tr:hover {
+  background-color: #ffeee6 !important;
+}
+
+.p-datatable .p-datatable-tbody > tr > td {
+  border-color: var(--surface-border) !important;
+  padding: 10px;
+}
+
+/* Override PrimeReact Sidebar */
+.p-sidebar {
+  background-color: var(--primary-light) !important;
+  border-color: transparent !important;
+}
+
+.p-sidebar .p-sidebar-header {
+  background-color: var(--primary-color) !important;
+  border-color: transparent !important;
+  padding: 16px;
+}
+
+.p-sidebar .p-sidebar-header .p-sidebar-close {
+  color: var(--text-on-accent) !important;
+}
+
+/* Override PrimeReact Tabs */
+.p-tabview .p-tabview-nav {
+  background-color: var(--surface-ground) !important;
+  border-color: var(--surface-border) !important;
+}
+
+.p-tabview .p-tabview-panels {
+  background-color: var(--surface-section) !important;
+  border-color: var(--surface-border) !important;
+}
+
+.p-tabview .p-tabview-nav button.p-tabview-nav-link {
+  color: var(--text-color) !important;
+}
+
+.p-tabview .p-tabview-nav button.p-tabview-nav-link.p-highlight {
+  background-color: var(--surface-section) !important;
+  border-color: var(--primary-color) !important;
+  color: var(--primary-color) !important;
+}
+
+/* Override PrimeReact Dialog */
+.p-dialog .p-dialog-header {
+  background-color: var(--surface-ground) !important;
+  border-color: var(--surface-border) !important;
+}
+
+.p-dialog .p-dialog-header .p-dialog-title {
+  color: var(--text-color) !important;
+}
+
+.p-dialog .p-dialog-content {
+  background-color: var(--surface-section) !important;
+  color: var(--text-color) !important;
+}
+
+/* Override PrimeReact Messages */
+.p-message {
+  background-color: var(--surface-section) !important;
+  border-color: var(--surface-border) !important;
+}
+
+.p-message.p-message-success {
+  background-color: #ecfdf5 !important;
+  border-color: var(--green-500) !important;
+  color: var(--green-500) !important;
+}
+
+.p-message.p-message-error {
+  background-color: #fef2f2 !important;
+  border-color: var(--red-500) !important;
+  color: var(--red-500) !important;
+}
+
+.p-message.p-message-warn {
+  background-color: #fffbeb !important;
+  border-color: var(--yellow-500) !important;
+  color: var(--yellow-500) !important;
+}
+
+.p-message.p-message-info {
+  background-color: #eff6ff !important;
+  border-color: var(--blue-500) !important;
+  color: var(--blue-500) !important;
+}
+
+/* Override PrimeReact Toast */
+.p-toast .p-toast-message {
+  background-color: var(--surface-section) !important;
+  border-color: var(--surface-border) !important;
+}
+
+/* Global PrimeReact overrides */
+.p-component {
+  color: var(--text-color) !important;
+}
+
+.p-label {
+  color: var(--text-color) !important;
+}
+
+body {
+  background-color: var(--surface-ground) !important;
+  color: var(--text-color) !important;
+}

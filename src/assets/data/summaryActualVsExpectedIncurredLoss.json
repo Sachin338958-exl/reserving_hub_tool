@@ -1,0 +1,110 @@
+[
+  {
+    "AccidentPeriod": 2013,
+    "PriorCumulativeIncurredLoss": 0,
+    "SelectedIncurredLossLDF": 1.000,
+    "ExpectedCumulativeIncurredLossAfter1Year": 0,
+    "ExpectedIncrementalIncurredIn1Year": 0,
+    "ActualIncrementalIncurredIn1Year": 0,
+    "IncurredAvE": null
+  },
+  {
+    "AccidentPeriod": 2014,
+    "PriorCumulativeIncurredLoss": 0,
+    "SelectedIncurredLossLDF": 1.000,
+    "ExpectedCumulativeIncurredLossAfter1Year": 0,
+    "ExpectedIncrementalIncurredIn1Year": 0,
+    "ActualIncrementalIncurredIn1Year": 0,
+    "IncurredAvE": null
+  },
+  {
+    "AccidentPeriod": 2015,
+    "PriorCumulativeIncurredLoss": 0,
+    "SelectedIncurredLossLDF": 1.000,
+    "ExpectedCumulativeIncurredLossAfter1Year": 0,
+    "ExpectedIncrementalIncurredIn1Year": 0,
+    "ActualIncrementalIncurredIn1Year": 0,
+    "IncurredAvE": null
+  },
+  {
+    "AccidentPeriod": 2016,
+    "PriorCumulativeIncurredLoss": 23720,
+    "SelectedIncurredLossLDF": 1.001,
+    "ExpectedCumulativeIncurredLossAfter1Year": 23750,
+    "ExpectedIncrementalIncurredIn1Year": 30,
+    "ActualIncrementalIncurredIn1Year": 30,
+    "IncurredAvE": null
+  },
+  {
+    "AccidentPeriod": 2017,
+    "PriorCumulativeIncurredLoss": 25500,
+    "SelectedIncurredLossLDF": 1.002,
+    "ExpectedCumulativeIncurredLossAfter1Year": 25514,
+    "ExpectedIncrementalIncurredIn1Year": 14,
+    "ActualIncrementalIncurredIn1Year": 50,
+    "IncurredAvE": 36
+  },
+  {
+    "AccidentPeriod": 2018,
+    "PriorCumulativeIncurredLoss": 28000,
+    "SelectedIncurredLossLDF": 1.003,
+    "ExpectedCumulativeIncurredLossAfter1Year": 28032,
+    "ExpectedIncrementalIncurredIn1Year": 32,
+    "ActualIncrementalIncurredIn1Year": 100,
+    "IncurredAvE": 68
+  },
+  {
+    "AccidentPeriod": 2019,
+    "PriorCumulativeIncurredLoss": 32800,
+    "SelectedIncurredLossLDF": 1.006,
+    "ExpectedCumulativeIncurredLossAfter1Year": 32904,
+    "ExpectedIncrementalIncurredIn1Year": 104,
+    "ActualIncrementalIncurredIn1Year": 300,
+    "IncurredAvE": 196
+  },
+  {
+    "AccidentPeriod": 2020,
+    "PriorCumulativeIncurredLoss": 36500,
+    "SelectedIncurredLossLDF": 1.014,
+    "ExpectedCumulativeIncurredLossAfter1Year": 36794,
+    "ExpectedIncrementalIncurredIn1Year": 294,
+    "ActualIncrementalIncurredIn1Year": 700,
+    "IncurredAvE": 406
+  },
+  {
+    "AccidentPeriod": 2021,
+    "PriorCumulativeIncurredLoss": 32500,
+    "SelectedIncurredLossLDF": 1.034,
+    "ExpectedCumulativeIncurredLossAfter1Year": 33145,
+    "ExpectedIncrementalIncurredIn1Year": 645,
+    "ActualIncrementalIncurredIn1Year": 1500,
+    "IncurredAvE": 855
+  },
+  {
+    "AccidentPeriod": 2022,
+    "PriorCumulativeIncurredLoss": 34200,
+    "SelectedIncurredLossLDF": 1.076,
+    "ExpectedCumulativeIncurredLossAfter1Year": 35652,
+    "ExpectedIncrementalIncurredIn1Year": 1452,
+    "ActualIncrementalIncurredIn1Year": 2800,
+    "IncurredAvE": 1348
+  },
+  {
+    "AccidentPeriod": 2023,
+    "PriorCumulativeIncurredLoss": 32800,
+    "SelectedIncurredLossLDF": 1.193,
+    "ExpectedCumulativeIncurredLossAfter1Year": 36611,
+    "ExpectedIncrementalIncurredIn1Year": 3811,
+    "ActualIncrementalIncurredIn1Year": 6700,
+    "IncurredAvE": 2889
+  },
+  {
+    "AccidentPeriod": 2024,
+    "PriorCumulativeIncurredLoss": 24500,
+    "SelectedIncurredLossLDF": 1.556,
+    "ExpectedCumulativeIncurredLossAfter1Year": 33403,
+    "ExpectedIncrementalIncurredIn1Year": 8903,
+    "ActualIncrementalIncurredIn1Year": 14000,
+    "IncurredAvE": 5097
+  }
+]

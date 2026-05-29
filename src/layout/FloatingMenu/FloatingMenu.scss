@@ -1,0 +1,64 @@
+/* Main container */
+.floating-menu {
+  position: relative;
+}
+
+/* Overlay styling */
+.floating-menu-overlay {
+  min-width: 260px;
+  padding: 12px;
+}
+
+/* Wrapper */
+.floating-menu-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Section titles */
+.floating-menu-title {
+  font-size: 10px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+/* Dropdown Section */
+.floating-menu-dropdown-section {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Autocomplete styling */
+.floating-menu-autocomplete {
+  width: 100%;
+}
+
+/* Divider between dropdown & checkbox */
+.floating-menu-divider {
+  height: 1px;
+  background: #e5e5e5;
+  margin: 4px 0;
+}
+
+/* Checkbox Section */
+.floating-menu-checkbox-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Checkbox item */
+.floating-menu-checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Checkbox label */
+.floating-menu-checkbox-label {
+  font-size: 10px;
+  color: #444;
+  cursor: pointer;
+}

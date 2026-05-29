@@ -1,0 +1,42 @@
+.UltimateLossRatio-component {
+  overflow: auto;
+  padding: 0.5rem;
+
+  .manual-input-loss-ratio-cell {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    width: 100%;
+    padding: 8px 0;
+  }
+
+  .manual-input-loss-ratio-input {
+    width: 100%;
+    min-width: 70px;
+  }
+
+  .manual-input-loss-ratio-comment-btn {
+    width: 22px;
+    height: 22px;
+    flex: 0 0 auto;
+  }
+
+  .manual-input-loss-ratio-comment-textarea {
+    width: 100%;
+    resize: vertical;
+    min-height: 90px;
+  }
+}
+
+.manual-input-loss-ratio-comment-popover {
+  &.p-overlaypanel {
+    width: 150px;
+    z-index: 1300;
+    transform: translateY(calc(-100% - 0.75rem));
+
+    &:before,
+    &:after {
+      display: none;
+    }
+  }
+}

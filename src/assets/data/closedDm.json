@@ -1,0 +1,93 @@
+[
+  {
+    "AccidentPeriod": 2013,
+    "CumulativeClosedCounts": 804,
+    "SelectedClosedCountsCDF": 1.000,
+    "SelectedClosedCountsDeveloped": "100.0%",
+    "ClosedCountsDMUltimate": 804
+  },
+  {
+    "AccidentPeriod": 2014,
+    "CumulativeClosedCounts": 165,
+    "SelectedClosedCountsCDF": 1.000,
+    "SelectedClosedCountsDeveloped": "100.0%",
+    "ClosedCountsDMUltimate": 165
+  },
+  {
+    "AccidentPeriod": 2015,
+    "CumulativeClosedCounts": 268,
+    "SelectedClosedCountsCDF": 1.000,
+    "SelectedClosedCountsDeveloped": "100.0%",
+    "ClosedCountsDMUltimate": 268
+  },
+  {
+    "AccidentPeriod": 2016,
+    "CumulativeClosedCounts": 490,
+    "SelectedClosedCountsCDF": 1.000,
+    "SelectedClosedCountsDeveloped": "100.0%",
+    "ClosedCountsDMUltimate": 490
+  },
+  {
+    "AccidentPeriod": 2017,
+    "CumulativeClosedCounts": 899,
+    "SelectedClosedCountsCDF": 1.000,
+    "SelectedClosedCountsDeveloped": "100.0%",
+    "ClosedCountsDMUltimate": 899
+  },
+  {
+    "AccidentPeriod": 2018,
+    "CumulativeClosedCounts": 412,
+    "SelectedClosedCountsCDF": 1.000,
+    "SelectedClosedCountsDeveloped": "100.0%",
+    "ClosedCountsDMUltimate": 412
+  },
+  {
+    "AccidentPeriod": 2019,
+    "CumulativeClosedCounts": 230,
+    "SelectedClosedCountsCDF": 1.000,
+    "SelectedClosedCountsDeveloped": "100.0%",
+    "ClosedCountsDMUltimate": 230
+  },
+  {
+    "AccidentPeriod": 2020,
+    "CumulativeClosedCounts": 105,
+    "SelectedClosedCountsCDF": 1.000,
+    "SelectedClosedCountsDeveloped": "100.0%",
+    "ClosedCountsDMUltimate": 105
+  },
+  {
+    "AccidentPeriod": 2021,
+    "CumulativeClosedCounts": 117,
+    "SelectedClosedCountsCDF": 1.000,
+    "SelectedClosedCountsDeveloped": "100.0%",
+    "ClosedCountsDMUltimate": 117
+  },
+  {
+    "AccidentPeriod": 2022,
+    "CumulativeClosedCounts": 75,
+    "SelectedClosedCountsCDF": 1.000,
+    "SelectedClosedCountsDeveloped": "100.0%",
+    "ClosedCountsDMUltimate": 75
+  },
+  {
+    "AccidentPeriod": 2023,
+    "CumulativeClosedCounts": 157,
+    "SelectedClosedCountsCDF": 1.002,
+    "SelectedClosedCountsDeveloped": "99.8%",
+    "ClosedCountsDMUltimate": 157
+  },
+  {
+    "AccidentPeriod": 2024,
+    "CumulativeClosedCounts": 80,
+    "SelectedClosedCountsCDF": 1.153,
+    "SelectedClosedCountsDeveloped": "86.7%",
+    "ClosedCountsDMUltimate": 92
+  },
+  {
+    "AccidentPeriod": 2025,
+    "CumulativeClosedCounts": 349,
+    "SelectedClosedCountsCDF": 1.650,
+    "SelectedClosedCountsDeveloped": "60.6%",
+    "ClosedCountsDMUltimate": 576
+  }
+]

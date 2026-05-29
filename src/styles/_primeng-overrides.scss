@@ -1,0 +1,401 @@
+/* Base radius/shadows */
+:root {
+  --p-border-radius: 12px;
+  --p-focus-ring: 0 0 0 3px rgba(252, 77, 4, 0.35);
+
+  /* Brand */
+  --p-primary-color: #fc4d04;
+  --p-primary-contrast-color: #ffffff;
+
+  /* Surfaces */
+  --p-content-background: #1b1b1b;
+  --p-surface-100: #2c2c2c;
+  --p-surface-200: #3a3a3a;
+  --p-content-color: #f5f5f5;
+  --p-text-muted-color: #e0e0e0;
+  --p-primary-hover-color: #fddbc8fa;
+  /* Accents */
+  --p-info-color: #00b4d8;
+  --p-info-contrast-color: #0b0e10;
+  --p-success-color: #00c853;
+  --p-warning-color: #ffd60a;
+  --p-help-color: #0077b6;
+  --p-icon-color: #1e293b;
+
+  --p-surface-200: #f8fafc !important;
+  --p-button-primary-color: #ffffff !important;
+  --p-button-primary-background: #fc4d04 !important;
+  --p-button-primary-border-color: #fc4d04 !important;
+  --p-button-primary-focus-ring-color: #fc4d04 !important;
+  --p-inputtext-focus-border-color: #fc4d04 !important;
+  --p-datatable-row-focus-ring-color: #fc4d04 !important;
+  --p-focus-ring-color: #fc4d04 !important;
+  --p-inputtext-focus-ring-shadow: #fc4d04 !important;
+
+  --p-checkbox-width: 16px !important;
+  --p-checkbox-height: 16px !important;
+
+  --p-datatable-header-cell-selected-background: #fddbc8fa !important;
+  --p-datatable-header-cell-selected-color: #fc4d04 !important;
+  --p-datatable-row-selected-background: #fff1e9 !important;
+  --p-datatable-row-selected-color: #fc4d04 !important;
+
+  --p-datatable-row-hover-background: #fff1e9 !important;
+  --p-checkbox-checked-border-color: #fc4d04 !important;
+
+  --p-checkbox-checked-background: #fc4d04 !important;
+  --p-checkbox-checked-focus-border-color: #fc4d04 !important;
+  --p-checkbox-checked-hover-background: #fc4d04 !important;
+
+  --p-checkbox-checked-hover-border-color: #fc4d04 !important;
+  --p-checkbox-checked-focus-border-color: #fc4d04 !important;
+
+  --p-radiobutton-checked-border-color: var(--p-primary-color) !important;
+  --p-radiobutton-checked-hover-border-color: var(
+    --p-primary-hover-color
+  ) !important;
+  --p-radiobutton-checked-focus-border-color: var(--p-primary-color) !important;
+  --p-radiobutton-focus-ring-color: var(--p-focus-ring-color) !important;
+  --p-radiobutton-checked-border-color: #fc4d04 !important;
+  --p-radiobutton-checked-background: #fc4d04 !important;
+
+  --p-listbox-option-selected-focus-background: #fff1e9 !important;
+  --p-listbox-option-selected-focus-color: #fc4d04 !important;
+  --p-listbox-option-selected-background: #fff1e9 !important;
+  --p-listbox-option-selected-color: #fc4d04 !important;
+
+  --p-dialog-header-padding: 1rem;
+  // --p-datatable-header-cell-selected-color: var(--p-highlight-color);
+
+  // --mat-button-protected-label-text-color: #fc4d04 !important;
+  // --mat-sys-primary: #fc4d04 !important;
+  // --mat-button-protected-container-color: #f8fafc !important;
+}
+
+/* Buttons */
+.p-button {
+  font-family: "Roboto Medium" !important;
+  font-size: 10px !important;
+  background: var(--color-primary);
+  border: none;
+
+  &:hover {
+    filter: brightness(1.1);
+  }
+}
+
+/* Cards / panels */
+.p-card,
+.p-panel {
+  background: var(--color-bg-2);
+  border: 1px solid var(--color-bg-3);
+  color: var(--color-light-1);
+}
+
+.p-button-text {
+  background: transparent;
+  border-color: transparent;
+  color: var(--p-icon-color) !important;
+}
+
+.p-button {
+  background: var(--p-primary-color);
+  color: var(--p-primary-contrast-color);
+  border: none;
+
+  &:hover {
+    filter: brightness(1.1);
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.p-card,
+.p-panel {
+  background: var(--p-surface-100);
+  border: 1px solid var(--p-surface-200);
+  color: var(--p-content-color);
+}
+
+/* ---------------------- Primary buttons ---------------------- */
+.p-button:not(:disabled):hover {
+  background-color: #fc4d04 !important;
+  /* desired hover color */
+  font-family: "Roboto Medium" !important;
+  font-size: 10px !important;
+  border-color: transparent !important;
+  color: white !important;
+  opacity: 1;
+  filter: brightness(1.1);
+  transition:
+    background-color 0.3s,
+    border-color 0.3s,
+    filter 0.3s;
+}
+
+.p-button:not(:disabled):active {
+  background-color: #fc4d04 !important;
+  /* keep same as hover or use different shade */
+  border-color: transparent !important;
+  color: white !important;
+  font-family: "Roboto Medium" !important;
+  font-size: 10px !important;
+}
+
+.p-button {
+  color: var(--p-button-primary-color);
+  background: var(--p-button-primary-background);
+  border: 1px solid var(--p-button-primary-border-color);
+  font-family: "Roboto Medium" !important;
+  font-size: 10px !important;
+}
+
+.p-button:not(:disabled):hover {
+  background-color: #ffbca2 !important;
+  color: #fc4d04 !important;
+  font-family: "Roboto Medium" !important;
+  font-size: 10px !important;
+}
+
+/* ---------------------- Text buttons ---------------------- */
+.p-button-text {
+  background: transparent;
+  border-color: transparent;
+  color: var(--p-button-text-primary-color);
+}
+
+.p-button-text:not(:disabled):hover {
+  background-color: #fc4d04 !important;
+  border-color: transparent;
+  color: white !important;
+  transition:
+    background-color 0.3s,
+    color 0.3s;
+}
+
+.p-button-text:not(:disabled):active {
+  background-color: #fc4d04 !important;
+  border-color: transparent;
+  color: white !important;
+}
+
+// .mat-mdc-raised-button:not(:disabled) {
+//   color: var(--mat-button-protected-label-text-color, var(--mat-sys-primary));
+//   // background-color: var(--mat-button-protected-container-color, var(--mat-sys-surface));
+// }
+// .mat-mdc-raised-button:hover {
+//   // background-color: #ffbca2 !important;
+//   // color: #000 !important;
+//     // box-shadow: var(--mat-button-protected-hover-container-elevation-shadow, var(--mat-sys-level2));
+// }
+
+/* ---------------------- Icon-only rounded buttons ---------------------- */
+.p-button-icon-only.p-button-rounded {
+  border-radius: 50%;
+}
+
+.p-button-icon {
+  font-size: 10px !important;
+}
+
+/* ---------------------- Focus states ---------------------- */
+
+.p-button:focus-visible {
+  outline: var(--p-button-primary-focus-ring-color) !important;
+}
+
+/* ---------------------- Rounded buttons ---------------------- */
+.p-button-rounded {
+  border-radius: var(--p-button-rounded-border-radius);
+}
+
+/* ---------------------- input ---------------------- */
+.p-inputtext:enabled:focus {
+  border-color: var(--p-button-primary-focus-ring-color) !important;
+  box-shadow: var(--p-inputtext-focus-ring-shadow) !important;
+}
+
+/* ================================
+   GLOBAL PRIME NG TOOLTIP
+   ================================ */
+
+.p-tooltip {
+  max-width: 260px;
+}
+
+.p-tooltip .p-tooltip-text {
+  background-color: #0a1825;
+  /* dark background */
+  color: #ffffff;
+  /* white text */
+  font-size: 10px;
+  font-weight: 400;
+  padding: 4px 10px;
+  border-radius: 5px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* Arrow color sync */
+.p-tooltip.p-tooltip-top .p-tooltip-arrow {
+  border-top-color: #0a1825;
+}
+
+.p-tooltip.p-tooltip-bottom .p-tooltip-arrow {
+  border-bottom-color: #0a1825;
+}
+
+.p-tooltip.p-tooltip-left .p-tooltip-arrow {
+  border-left-color: #0a1825;
+}
+
+.p-tooltip.p-tooltip-right .p-tooltip-arrow {
+  border-right-color: #0a1825;
+}
+
+.p-button-secondary {
+  background: var(--p-button-secondary-background);
+  border: 0px solid var(--p-button-secondary-border-color) !important;
+  color: var(--p-button-secondary-color);
+}
+
+.p-radiobutton-checked .p-radiobutton-box {
+  border-color: var(--p-radiobutton-checked-border-color);
+  background: var(--p-radiobutton-checked-background);
+}
+
+.p-listbox:not(.p-disabled)
+  .p-listbox-option.p-listbox-option-selected.p-focus {
+  background: var(--p-listbox-option-selected-focus-background) !important;
+  color: var(--p-listbox-option-selected-focus-color) !important;
+}
+
+.p-listbox .p-listbox-list .p-listbox-option.p-listbox-option-selected {
+  background: var(--p-listbox-option-selected-background) !important;
+  color: var(--p-listbox-option-selected-color) !important;
+}
+
+.p-dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  height: 20% !important;
+  padding: 12px 15px !important;
+  background-color: #ff4500 !important;
+  color: #ffffff !important;
+  border-radius: 11px 11px 0 0 !important;
+  .p-dialog-title {
+    font-size: 12px !important;
+    font-family: "Roboto Semibold" !important;
+  }
+  .p-dialog-header-close {
+    color: #ffffff !important;
+    .p-dialog-header-close-icon {
+      // font-size: 12px !important;
+      width: 12px;
+      height: 12px;
+    }
+    &:hover {
+      color: #ff4500 !important;
+    }
+  }
+  .p-link:focus-visible {
+    outline: 0 none;
+    outline-offset: 0;
+    box-shadow: 0 0 0 0.2rem transparent;
+  }
+}
+
+.p-button:focus {
+    outline: 0 none;
+    outline-offset: 0;
+    box-shadow: 0 0 0 0.2rem transparent;
+}
+
+.p-button-text.p-button-secondary {
+  .p-icon {
+    color: #ffffff !important;
+  }
+}
+
+.p-tooltip .p-tooltip-text {
+  box-shadow: none !important;
+}
+
+.p-tooltip-right .p-tooltip-arrow {
+  margin-top: -0.2rem !important;
+}
+
+.p-tabview .p-tabview-nav li.p-highlight .p-tabview-nav-link {
+  background: var(--p-checkbox-checked-hover-border-color);
+  border-color: var(--p-checkbox-checked-hover-border-color);
+  color: white;
+}
+
+.p-dropdown-panel .p-dropdown-items .p-dropdown-item.p-highlight {
+  background: #fddbc8fa !important;
+}
+
+.p-dropdown-panel .p-dropdown-items .p-dropdown-item.p-highlight.p-focus {
+  background: #fddbc8fa !important;
+}
+
+.p-multiselect-panel
+  .p-multiselect-items
+  .p-multiselect-item.p-highlight.p-focus {
+  background: #fddbc8fa !important;
+}
+
+.p-multiselect-panel .p-multiselect-items .p-multiselect-item.p-highlight {
+  color: #495057;
+  background: #fddbc8fa !important;
+}
+
+.p-checkbox:not(.p-disabled):has(.p-checkbox-input:hover).p-highlight
+  .p-checkbox-box {
+  border-color: #ff4500 !important;
+  background: #ff4500 !important;
+  color: #ffffff !important;
+}
+
+.p-checkbox.p-highlight .p-checkbox-box {
+  border-color: #ff4500 !important;
+  background: #ff4500 !important;
+  color: #ffffff !important;
+}
+
+.p-multiselect:not(.p-disabled):hover {
+  border-color: #ff4500 !important;
+}
+
+.p-multiselect:not(.p-disabled).p-focus {
+  outline: 0 none;
+  outline-offset: 0;
+  box-shadow: 0 0 0 0.2rem #fddbc8fa !important;
+  border-color: #ff4500 !important;
+}
+
+.p-tabview-title {
+    line-height: 1.5;
+    white-space: nowrap;
+}
+
+
+.p-overlaypanel .p-overlaypanel-close:enabled:hover {
+    background: #ff4500;
+    color: #ffffff;
+}
+.p-overlaypanel .p-overlaypanel-close {
+    background: #ff4500;
+    color: #ffffff;
+    width: 1.5rem;
+    height: 1.5rem;
+    transition: background-color 0.2s, color 0.2s, box-shadow 0.2s;
+    border-radius: 50%;
+    position: absolute;
+    top: -1rem;
+    right: -1rem;
+}

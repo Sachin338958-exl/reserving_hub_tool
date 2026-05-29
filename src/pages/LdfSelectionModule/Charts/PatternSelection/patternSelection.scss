@@ -1,0 +1,47 @@
+.sync-Button {
+ position: absolute;
+    right: 60px;
+    top: 6px;
+    z-index: 9;
+}
+
+.parent {
+  height: 100vh; // or any fixed height
+  overflow: hidden; // prevents parent from scrolling
+  display: flex;
+  flex-direction: column;
+ 
+  .child-1 {
+    flex: 1; // take remaining space
+    overflow-y: auto; // scrollable area
+    //background: #f5f5f5;
+  }
+ 
+  .child-2 {
+    position: sticky;
+    bottom: 0; // stick to bottom inside parent
+    height: 20px;
+    //background: #f5f5f5;
+    color: #fff;
+    z-index: 10;
+    margin-top: 10px;
+  }
+}
+
+// .ag-header {
+//   position: sticky;
+//   top: 0;
+//   z-index: 10;
+// }
+// html, body {
+//   overflow: auto;
+//   scrollbar-width: none; // Firefox
+//   -ms-overflow-style: none; // IE/Edge
+// }
+ 
+// html::-webkit-scrollbar,
+// body::-webkit-scrollbar {
+//   display: none; // Chrome, Safari
+// }
+
+

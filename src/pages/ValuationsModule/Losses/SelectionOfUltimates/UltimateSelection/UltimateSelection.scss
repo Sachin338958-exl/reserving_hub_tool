@@ -1,0 +1,64 @@
+.UltimateSelection-component {
+  overflow: auto;
+  padding: 0.5rem;
+
+  /* Target the custom PrimeReact dropdown inside AG Grid */
+  .custom-aggrid-dropdown {
+    width: 100%;
+    min-width: 165px;
+    height: 28px;
+    font-size: 13px;
+    line-height: 2;
+
+    .p-dropdown-label {
+      padding: 0 0.5rem;
+    }
+
+    .p-dropdown-trigger {
+      height: 28px; // Align the trigger icon vertically
+    }
+  }
+
+  .manual-selected-cell {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    position: relative;
+    width: 100%;
+    padding: 8px 0;
+    .manual-selected-input {
+      width: 100%;
+      min-width: 70px;
+    }
+
+    .manual-selected-comment-btn {
+      width: 25px;
+      height: 22px;
+    }
+  }
+
+  .manual-selected-comment-popover {
+    width: 150px;
+    z-index: 1100;
+    .p-overlaypanel-content {
+      .manual-selected-comment-textarea {
+        width: 100%;
+        resize: vertical;
+        min-height: 100%;
+      }
+    }
+  }
+}
+
+/* OverlayPanel is appended to body, so use a global selector for positioning. */
+.manual-selected-comment-popover.p-overlaypanel {
+  width: 150px;
+  z-index: 1300;
+  transform: translateY(calc(-100% - 0.75rem));
+}
+
+/* Hide default arrow so popover appears clean when shifted above the trigger. */
+.manual-selected-comment-popover.p-overlaypanel:before,
+.manual-selected-comment-popover.p-overlaypanel:after {
+  display: none;
+}

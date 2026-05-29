@@ -1,0 +1,128 @@
+[
+    {
+      "accident_period": 2013,
+      "earned_exposure": 20500,
+      "selected_exposure_cdf": 1.0,
+      "annualized_exposure": 20500,
+      "manual_input_exposure": "",
+      "ultimate_exposure_selection": "Annualized exposure",
+      "ultimate_exposure": 20500
+    },
+    {
+      "accident_period": 2014,
+      "earned_exposure": 22000,
+      "selected_exposure_cdf": 1.0,
+      "annualized_exposure": 22000,
+      "manual_input_exposure": "",
+      "ultimate_exposure_selection": "Annualized exposure",
+      "ultimate_exposure": 22000
+    },
+    {
+      "accident_period": 2015,
+      "earned_exposure": 23500,
+      "selected_exposure_cdf": 1.0,
+      "annualized_exposure": 23500,
+      "manual_input_exposure": "",
+      "ultimate_exposure_selection": "Annualized exposure",
+      "ultimate_exposure": 23500
+    },
+    {
+      "accident_period": 2016,
+      "earned_exposure": 25000,
+      "selected_exposure_cdf": 1.0,
+      "annualized_exposure": 25000,
+      "manual_input_exposure": "",
+      "ultimate_exposure_selection": "Annualized exposure",
+      "ultimate_exposure": 25000
+    },
+    {
+      "accident_period": 2017,
+      "earned_exposure": 26500,
+      "selected_exposure_cdf": 1.0,
+      "annualized_exposure": 26500,
+      "manual_input_exposure": "",
+      "ultimate_exposure_selection": "Annualized exposure",
+      "ultimate_exposure": 26500
+    },
+    {
+      "accident_period": 2018,
+      "earned_exposure": 28000,
+      "selected_exposure_cdf": 1.0,
+      "annualized_exposure": 28000,
+      "manual_input_exposure": "",
+      "ultimate_exposure_selection": "Annualized exposure",
+      "ultimate_exposure": 28000
+    },
+    {
+      "accident_period": 2019,
+      "earned_exposure": 31000,
+      "selected_exposure_cdf": 1.0,
+      "annualized_exposure": 31000,
+      "manual_input_exposure": "",
+      "ultimate_exposure_selection": "Annualized exposure",
+      "ultimate_exposure": 31000
+    },
+    {
+      "accident_period": 2020,
+      "earned_exposure": 34000,
+      "selected_exposure_cdf": 1.0,
+      "annualized_exposure": 34000,
+      "manual_input_exposure": "",
+      "ultimate_exposure_selection": "Annualized exposure",
+      "ultimate_exposure": 34000
+    },
+    {
+      "accident_period": 2021,
+      "earned_exposure": 33000,
+      "selected_exposure_cdf": 1.0,
+      "annualized_exposure": 33000,
+      "manual_input_exposure": "",
+      "ultimate_exposure_selection": "Annualized exposure",
+      "ultimate_exposure": 33000
+    },
+    {
+      "accident_period": 2022,
+      "earned_exposure": 37000,
+      "selected_exposure_cdf": 1.0,
+      "annualized_exposure": 37000,
+      "manual_input_exposure": "",
+      "ultimate_exposure_selection": "Annualized exposure",
+      "ultimate_exposure": 37000
+    },
+    {
+      "accident_period": 2023,
+      "earned_exposure": 42000,
+      "selected_exposure_cdf": 1.0,
+      "annualized_exposure": 42000,
+      "manual_input_exposure": "",
+      "ultimate_exposure_selection": "Annualized exposure",
+      "ultimate_exposure": 42000
+    },
+    {
+      "accident_period": 2024,
+      "earned_exposure": 47040,
+      "selected_exposure_cdf": 1.0,
+      "annualized_exposure": 47040,
+      "manual_input_exposure": "",
+      "ultimate_exposure_selection": "Annualized exposure",
+      "ultimate_exposure": 47040
+    },
+    {
+      "accident_period": 2025,
+      "earned_exposure": 39000,
+      "selected_exposure_cdf": 1.0,
+      "annualized_exposure": 39000,
+      "manual_input_exposure": "",
+      "ultimate_exposure_selection": "Annualized exposure",
+      "ultimate_exposure": 39000
+    },
+    {
+      "accident_period": "Total",
+      "earned_exposure": 408540,
+      "selected_exposure_cdf": "",
+      "annualized_exposure": 0,
+      "manual_input_exposure": "",
+      "ultimate_exposure_selection": "",
+      "ultimate_exposure": 408540
+    }
+  ]

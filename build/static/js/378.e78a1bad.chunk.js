@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkfigma_ui_proj_frontend=globalThis.webpackChunkfigma_ui_proj_frontend||[]).push([[378],{1378(o,n,e){e.r(n),e.d(n,{default:()=>a});var t=e(5043),u=e(579);const a=()=>((0,t.useEffect)(()=>{console.log("NotFound mounted")},[]),(0,u.jsx)("div",{className:"NotFound-component",children:"404 Page Not Found"}))}}]);
+//# sourceMappingURL=378.e78a1bad.chunk.js.map

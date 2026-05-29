@@ -1,0 +1,30 @@
+.InitialExpectedUltimateCounts-component {
+  .counts-apriori-editable-cell {
+    background-color: #fff3b0;
+  }
+
+  .counts-apriori-editable-cell-wrap {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+
+  .counts-apriori-editable-input {
+    width: 100%;
+    min-width: 86px;
+  }
+
+  .counts-apriori-comment-btn {
+    flex-shrink: 0;
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+
+  .counts-apriori-comment-popover {
+    width: 18rem;
+  }
+
+  .counts-apriori-comment-textarea {
+    width: 100%;
+  }
+}

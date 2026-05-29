@@ -1,0 +1,97 @@
+/* ========================================
+   SELECTED PROFILES CONTAINER
+   ======================================== */
+.selected-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 600px;
+  gap: 4px;
+  margin: 2px auto;
+  padding: 4px;
+  border: 2px solid var(--accent);
+  border-radius: 8px;
+  background-color: var(--sidebar-bg, #f8a270);
+  box-sizing: border-box;
+}
+
+/* ========================================
+   SELECTED PROFILES TITLE
+   ======================================== */
+.main-title {
+  width: 48%;
+  max-width: 180px;
+  padding: 2px 0;
+  margin: 0 auto 2px auto;
+  background-color: var(--accent);
+  color: rgb(255, 255, 255);
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* ========================================
+   PROFILES GRID
+   ======================================== */
+.profiles-grid {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  width: 100%;
+  max-width: 100%;
+  gap: 4px;
+  margin: 2px auto;
+  padding: 2px;
+  overflow-x: auto;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+
+/* Tablets (max-width: 768px) */
+@media (max-width: 768px) {
+  .selected-container {
+    flex-direction: column;
+    gap: 4px;
+    max-width: 98vw;
+    padding: 4px;
+  }
+
+  .main-title {
+    width: 90%;
+    max-width: 300px;
+    font-size: 10px;
+  }
+
+  .profiles-grid {
+    width: 100%;
+    gap: 4px;
+  }
+}
+
+/* Mobile (max-width: 600px) */
+@media (max-width: 600px) {
+  .selected-container {
+    flex-direction: column;
+    gap: 2px;
+    max-width: 100vw;
+    padding: 2px;
+  }
+
+  .main-title {
+    width: 100%;
+    max-width: 220px;
+    font-size: 10px;
+  }
+
+  .profiles-grid {
+    width: 100%;
+    gap: 2px;
+  }
+}

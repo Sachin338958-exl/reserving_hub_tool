@@ -1,0 +1,145 @@
+[
+  {
+    "AccidentPeriod": 2013,
+    "UltimatePremium": 49878,
+    "CumulativeIncurredLoss": 52122,
+    "CumulativePaidLoss": 51575,
+    "CumulativeCaseOutstanding": 547,
+    "SelectedUltimateLoss": 52122,
+    "IBNRLoss": null,
+    "SelectedUlitmateLossRatio": "104.50%",
+    "PriorSelectedUlitmateLossRatio": "103.98%"
+  },
+  {
+    "AccidentPeriod": 2014,
+    "UltimatePremium": 84240,
+    "CumulativeIncurredLoss": 52019,
+    "CumulativePaidLoss": 51059,
+    "CumulativeCaseOutstanding": 960,
+    "SelectedUltimateLoss": 53229,
+    "IBNRLoss": 1210,
+    "SelectedUlitmateLossRatio": "63.19%",
+    "PriorSelectedUlitmateLossRatio": "61.01%"
+  },
+  {
+    "AccidentPeriod": 2015,
+    "UltimatePremium": 85253,
+    "CumulativeIncurredLoss": 54882,
+    "CumulativePaidLoss": 54387,
+    "CumulativeCaseOutstanding": 495,
+    "SelectedUltimateLoss": 61775,
+    "IBNRLoss": 6892,
+    "SelectedUlitmateLossRatio": "72.46%",
+    "PriorSelectedUlitmateLossRatio": "63.86%"
+  },
+  {
+    "AccidentPeriod": 2016,
+    "UltimatePremium": 82588,
+    "CumulativeIncurredLoss": 49856,
+    "CumulativePaidLoss": 48667,
+    "CumulativeCaseOutstanding": 1189,
+    "SelectedUltimateLoss": 61729,
+    "IBNRLoss": 11873,
+    "SelectedUlitmateLossRatio": "74.74%",
+    "PriorSelectedUlitmateLossRatio": "60.76%"
+  },
+  {
+    "AccidentPeriod": 2017,
+    "UltimatePremium": 84338,
+    "CumulativeIncurredLoss": 46864,
+    "CumulativePaidLoss": 45951,
+    "CumulativeCaseOutstanding": 912,
+    "SelectedUltimateLoss": 63826,
+    "IBNRLoss": 16963,
+    "SelectedUlitmateLossRatio": "75.68%",
+    "PriorSelectedUlitmateLossRatio": "59.12%"
+  },
+  {
+    "AccidentPeriod": 2018,
+    "UltimatePremium": 85210,
+    "CumulativeIncurredLoss": 36117,
+    "CumulativePaidLoss": 34726,
+    "CumulativeCaseOutstanding": 1390,
+    "SelectedUltimateLoss": 55177,
+    "IBNRLoss": 19061,
+    "SelectedUlitmateLossRatio": "64.75%",
+    "PriorSelectedUlitmateLossRatio": "63.75%"
+  },
+  {
+    "AccidentPeriod": 2019,
+    "UltimatePremium": 80493,
+    "CumulativeIncurredLoss": 26664,
+    "CumulativePaidLoss": 25485,
+    "CumulativeCaseOutstanding": 1179,
+    "SelectedUltimateLoss": 50177,
+    "IBNRLoss": 23512,
+    "SelectedUlitmateLossRatio": "62.34%",
+    "PriorSelectedUlitmateLossRatio": "61.14%"
+  },
+  {
+    "AccidentPeriod": 2020,
+    "UltimatePremium": 83926,
+    "CumulativeIncurredLoss": 23582,
+    "CumulativePaidLoss": 22502,
+    "CumulativeCaseOutstanding": 1080,
+    "SelectedUltimateLoss": 55235,
+    "IBNRLoss": 31653,
+    "SelectedUlitmateLossRatio": "65.81%",
+    "PriorSelectedUlitmateLossRatio": "63.41%"
+  },
+  {
+    "AccidentPeriod": 2021,
+    "UltimatePremium": 65000,
+    "CumulativeIncurredLoss": 15891,
+    "CumulativePaidLoss": 14684,
+    "CumulativeCaseOutstanding": 1207,
+    "SelectedUltimateLoss": 46216,
+    "IBNRLoss": 30325,
+    "SelectedUlitmateLossRatio": "71.10%",
+    "PriorSelectedUlitmateLossRatio": "68.20%"
+  },
+  {
+    "AccidentPeriod": 2022,
+    "UltimatePremium": 81000,
+    "CumulativeIncurredLoss": 11009,
+    "CumulativePaidLoss": 10315,
+    "CumulativeCaseOutstanding": 694,
+    "SelectedUltimateLoss": 58420,
+    "IBNRLoss": 47410,
+    "SelectedUlitmateLossRatio": "72.12%",
+    "PriorSelectedUlitmateLossRatio": "73.12%"
+  },
+  {
+    "AccidentPeriod": 2023,
+    "UltimatePremium": 78000,
+    "CumulativeIncurredLoss": 1998,
+    "CumulativePaidLoss": 1627,
+    "CumulativeCaseOutstanding": 371,
+    "SelectedUltimateLoss": 53040,
+    "IBNRLoss": 51042,
+    "SelectedUlitmateLossRatio": "68.00%",
+    "PriorSelectedUlitmateLossRatio": "69.20%"
+  },
+  {
+    "AccidentPeriod": 2024,
+    "UltimatePremium": 84141,
+    "CumulativeIncurredLoss": 198,
+    "CumulativePaidLoss": 149,
+    "CumulativeCaseOutstanding": 49,
+    "SelectedUltimateLoss": 57216,
+    "IBNRLoss": 57018,
+    "SelectedUlitmateLossRatio": "68.00%",
+    "PriorSelectedUlitmateLossRatio": "76.10%"
+  },
+  {
+    "AccidentPeriod": 2025,
+    "UltimatePremium": 82004,
+    "CumulativeIncurredLoss": 26,
+    "CumulativePaidLoss": 19,
+    "CumulativeCaseOutstanding": 7,
+    "SelectedUltimateLoss": 58254,
+    "IBNRLoss": 58228,
+    "SelectedUlitmateLossRatio": "71.04%",
+    "PriorSelectedUlitmateLossRatio": "73.43%"
+  }
+]

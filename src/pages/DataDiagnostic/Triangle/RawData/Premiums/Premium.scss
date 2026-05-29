@@ -1,0 +1,55 @@
+.Premiums-component {
+  flex: 1; /* fills tab panel height */
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+  padding: 0.5rem;
+  .chart-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: auto;
+    margin-bottom: 0.5rem;
+    .chart {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      overflow: auto;
+    }
+  }
+  /* AG Grid overrides scoped inside this container only */
+  .ag-theme-alpine {
+    display: flex;
+    flex-direction: column;
+    height: 100%; /* take full height of parent tab panel */
+    width: 100%;
+    box-sizing: border-box;
+
+    .ag-header {
+      flex: 0 0 auto; /* fixed header */
+    }
+
+    .ag-body-viewport {
+      flex: 1 1 auto; /* take remaining space */
+      overflow-y: auto;
+      overflow-x: auto;
+    }
+
+    .ag-paging-panel {
+      flex: 0 0 auto; /* fixed pagination */
+    }
+
+    .ag-root-wrapper {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      width: 100%;
+      .ag-root-wrapper-body {
+        flex: 1 1 auto;
+        display: flex;
+        flex-direction: row;
+        height: 100%;
+      }
+    }
+  }
+}

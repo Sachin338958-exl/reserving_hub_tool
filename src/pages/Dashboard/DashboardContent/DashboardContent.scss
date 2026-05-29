@@ -1,0 +1,333 @@
+.dashboard-form-container {
+  // // height: 100%;
+  // width: 100%;
+  // display: flex;
+  // // justify-content: center;
+  // // align-items: center;
+  // padding: 20px;
+
+  width: 100%;
+  flex: 1; /* 🔥 ADD THIS */
+  display: flex;
+  flex-direction: column;
+  // padding: 20px;
+
+  .subHeader {
+    height: 48px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    .open-popup-wrapper {
+      // display: flex;
+      // justify-content: flex-start;
+      margin-right: auto;
+      padding-right: 12px;
+
+      .open-popup-btn {
+        background: #ff4500 !important;
+        border: none !important;
+        font-size: 10px;
+
+        &:hover {
+          background: #f8c8acfa !important;
+        }
+      }
+    }
+
+    .toggle-container {
+      display: inline-flex;
+      // align-items: center;
+      height: 30px;
+      border: 1px solid #fc4d04;
+      border-radius: 6px;
+      overflow: hidden;
+      white-space: nowrap;
+      background-color: #fff;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+
+      /* Toggle Buttons */
+      .toggle-btn {
+        height: 100%;
+        padding: 0 14px;
+        border: none;
+        background-color: #fff;
+        color: #fc4d04;
+        font-size: 11px;
+        font-weight: 600;
+        line-height: 1;
+        cursor: pointer;
+        transition: all 0.25s ease;
+
+        &:hover {
+          background-color: #fff4ef;
+        }
+      }
+
+      /* Divider Border */
+
+      .toggle-btn:not(:last-child) {
+        border-right: 1px solid #fc4d04;
+      }
+
+      /* Active Toggle */
+      .toggle-btn.active {
+        background-color: #fd5310;
+        color: #fff;
+      }
+    }
+  }
+  .summaryMainPage-component {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  .dashboard-filter-dialog {
+    width: min(1000px, 92vw);
+
+    .p-dialog-content {
+      padding-top: 0.5rem !important;
+
+      .form-wrapper {
+        width: 100%;
+        flex: 1; /* 🔥 ADD THIS */
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+        // width: 100%;
+        // height: 100%;
+        // // max-width: 1100px;
+        background: #ffffff;
+        // padding: 40px;
+        border-radius: 12px;
+        box-shadow: 0 0 25px rgba(255, 140, 0, 0.15);
+
+        .form-title {
+          text-align: center;
+          color: #ff8c00;
+          margin-bottom: 30px;
+          font-size: 22px;
+        }
+
+        /* GRID SECTION */
+        .form-grid {
+          row-gap: 25px;
+          column-gap: 20px;
+
+          .field {
+            label {
+              display: block;
+              margin-bottom: 8px;
+              color: #000;
+              font-size: 10px;
+            }
+
+            .p-dropdown {
+              width: 100%;
+              // height: 40px; // 👈 increase overall height
+
+              .p-dropdown-label {
+                display: flex;
+                align-items: center; // vertically center text
+                height: 100%;
+                padding-left: 12px;
+                font-size: 10px;
+              }
+
+              .p-dropdown-trigger {
+                width: 3rem;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              }
+            }
+          }
+        }
+
+        /* BUTTON SECTION */
+        .button-wrapper {
+          margin-top: 60px;
+          display: flex;
+          justify-content: center;
+
+          .submit-btn {
+            width: 90px;
+            background: #ff4500 !important;
+            border: none !important;
+            font-size: 10px;
+
+            &:hover {
+              background: #f8c8acfa !important;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  /* =========================
+     RESPONSIVE DESIGN
+  ========================= */
+
+  @media (max-width: 768px) {
+    .subHeader {
+      height: auto;
+      gap: 8px;
+      padding: 8px 12px;
+      flex-wrap: wrap;
+      justify-content: space-between;
+
+      .open-popup-wrapper {
+        padding-right: 0;
+      }
+
+      .toggle-container {
+        height: 32px;
+
+        .toggle-btn {
+          font-size: 10px;
+          padding: 0 10px;
+        }
+      }
+    }
+
+    .dashboard-filter-dialog {
+      width: 95vw;
+    }
+
+    .form-wrapper {
+      padding: 20px;
+
+      .button-wrapper {
+        .submit-btn {
+          width: 100%;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 480px) {
+    .form-wrapper {
+      padding: 15px;
+
+      .form-title {
+        font-size: 18px;
+      }
+
+      .form-grid {
+        row-gap: 18px;
+      }
+    }
+  }
+}
+
+/* PrimeReact Dialog is rendered in a portal (outside .dashboard-form-container),
+   so keep dialog styling at top-level selectors. */
+.dashboard-filter-dialog {
+  width: min(1000px, 92vw);
+
+  .p-dialog-content {
+    padding-top: 0.5rem !important;
+
+    .form-wrapper {
+      width: 100%;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      padding: 20px;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 0 25px rgba(255, 140, 0, 0.15);
+
+      .form-title {
+        text-align: center;
+        color: #ff8c00;
+        margin-bottom: 30px;
+        font-size: 22px;
+      }
+
+      .form-grid {
+        row-gap: 25px;
+        column-gap: 20px;
+
+        .field {
+          label {
+            display: block;
+            margin-bottom: 8px;
+            color: #000;
+            font-size: 10px;
+          }
+
+          .p-dropdown {
+            width: 100%;
+
+            .p-dropdown-label {
+              display: flex;
+              align-items: center;
+              height: 100%;
+              padding-left: 12px;
+              font-size: 10px;
+            }
+
+            .p-dropdown-trigger {
+              width: 3rem;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+            }
+          }
+        }
+      }
+
+      .button-wrapper {
+        margin-top: 60px;
+        display: flex;
+        justify-content: center;
+
+        .submit-btn {
+          width: 90px;
+          background: #ff4500 !important;
+          border: none !important;
+          font-size: 10px;
+
+          &:hover {
+            background: #f8c8acfa !important;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-filter-dialog {
+    width: 95vw;
+
+    .form-wrapper {
+      padding: 20px;
+
+      .button-wrapper {
+        .submit-btn {
+          width: 100%;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-filter-dialog {
+    .form-wrapper {
+      padding: 15px;
+
+      .form-title {
+        font-size: 18px;
+      }
+
+      .form-grid {
+        row-gap: 18px;
+      }
+    }
+  }
+}

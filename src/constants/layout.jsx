@@ -1,0 +1,23 @@
+/**
+ * Layout Constants
+ * Standard layout dimensions and radius
+ */
+
+export const LAYOUT = {
+  SIDEBAR_WIDTH: 260,
+  SIDEBAR_WIDTH_TABLET: 240,
+  SIDEBAR_WIDTH_MOBILE: 220,
+
+  OPTIONS_WIDTH: 340,
+  OPTIONS_WIDTH_TABLET: 300,
+  OPTIONS_WIDTH_MOBILE: 250,
+
+  BORDER_RADIUS: 8,
+  BORDER_RADIUS_SM: 6,
+
+  Z_INDEX_SIDEBAR: 60,
+  Z_INDEX_SIDEBAR_TOGGLE: 90,
+  Z_INDEX_MODAL: 100,
+};
+
+export default LAYOUT;

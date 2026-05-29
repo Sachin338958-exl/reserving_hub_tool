@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkfigma_ui_proj_frontend=globalThis.webpackChunkfigma_ui_proj_frontend||[]).push([[526],{7526(e){e.exports=JSON.parse('[{"id":1,"name":"John","email":"john@test.com","role":"Admin"},{"id":2,"name":"Alice","email":"alice@test.com","role":"User"},{"id":3,"name":"Mark","email":"mark@test.com","role":"Manager"}]')}}]);

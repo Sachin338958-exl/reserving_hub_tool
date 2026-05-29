@@ -1,0 +1,23 @@
+
+.LdfFloatingMenu-container {
+  height: 100%; // take full height of parent
+  min-height: 100%;
+  position: relative;
+  // background-attachment: #2596be;
+  .tabsGroup {
+    flex: 1; // take remaining space
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    }
+
+    
+  .float-button {
+    position: absolute;
+    top: 6px;
+    right: 20px;
+    background: #ff4500;
+    color: #ffffff !important;
+    border-color: transparent;
+  }
+}

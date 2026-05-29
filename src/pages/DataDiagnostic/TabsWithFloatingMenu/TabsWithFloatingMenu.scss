@@ -1,0 +1,104 @@
+// /* src/App.css */
+// .p-button {
+//   position: relative;
+//   z-index: 1000;
+// }
+
+// .p-overlaypanel {
+//   min-width: 200px;
+// }
+
+.TabsFloatingMenu-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  .tabsGroup {
+    position: relative;
+    flex: 1; /* fills remaining height */
+    display: flex;
+    flex-direction: column;
+    overflow: auto;
+    .p-tabview-panels {
+      flex: 1; /* tab panel container */
+      display: flex;
+      flex-direction: column;
+      overflow: auto;
+      .p-tabview-panel {
+        flex: 1; /* fills tab panel height */
+        display: flex;
+        flex-direction: column;
+        overflow: auto;
+        .content {
+          flex: 1;
+          display: flex;
+          flex-direction: column;
+          overflow: auto;
+        }
+      }
+    }
+  }
+  .float-button {
+    position: absolute;
+    top: 4px;
+    right: 20px;
+    background: #ff4500;
+    color: #ffffff !important;
+    border-color: transparent;
+  }
+  .toggle-inc-dec-buttons {
+    position: absolute;
+    top: 4px;
+    right: 290px;
+    z-index: 1000; /* Ensure it appears above other content */
+    // .p-selectbutton .p-button {
+    //   min-width: 60px;
+    //   font-size: 18px;
+    // }
+
+    // .p-selectbutton .p-button.p-highlight {
+    //   background: #4caf50;
+    //   color: white;
+    // }
+
+    .p-selectbutton .p-button {
+      min-width: 70px;
+      font-size: 10px;
+      padding: 6px 12px;
+      transition: all 0.2s ease;
+    }
+
+    .p-selectbutton .p-button.p-highlight {
+      background: #4caf50 !important;
+      color: #fff !important;
+      border-color: #4caf50 !important;
+    }
+    .p-selectbutton .p-button:focus {
+      box-shadow: none;
+    }
+
+    .inc-dec-btn {
+      display: inline-block;
+      width: 100%;
+      text-align: center;
+    }
+
+    .p-button:hover {
+      background: #e8f5e9;
+    }
+  }
+  .floating-auto-menu {
+    position: absolute;
+    top: 4px;
+    right: 60px;
+    z-index: 1000; /* Ensure it appears above other content */
+  }
+  .toggleTableChart {
+    position: absolute;
+    top: 4px;
+    right: 20px;
+    background: #ff4500;
+    color: #ffffff !important;
+    border-color: transparent;
+  }
+}

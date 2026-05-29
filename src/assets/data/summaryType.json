@@ -1,0 +1,28 @@
+[
+    {
+      "UltimatePremium": 2016,
+      "UltimateExposure": 25000,
+      "SelectedUltimateLoss": " ",
+      "SelectedUltimateLossRatio": " ",
+      "CumnulativeIncurredLoss": " ",
+      "CumnulativePaidLoss": " ",
+      "CumnulativeCaseOutstanding":" ",
+      "IBNRLoss":" ",
+      "IncurredAvEUltimateLoss":" ",
+      "PaidAvEUltimateLoss":" ",
+      "UltimateLossMovement":" "
+    },
+    {
+        "UltimatePremium": 2017,
+        "UltimateExposure": 26500,
+        "SelectedUltimateLoss": " ",
+        "SelectedUltimateLossRatio": " ",
+        "CumnulativeIncurredLoss": " ",
+        "CumnulativePaidLoss": " ",
+        "CumnulativeCaseOutstanding":" ",
+        "IBNRLoss":" ",
+        "IncurredAvEUltimateLoss":" ",
+        "PaidAvEUltimateLoss":" ",
+        "UltimateLossMovement":" "
+      }
+]
